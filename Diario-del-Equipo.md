@@ -1,3 +1,13 @@
+# Nombre del proyecto: decide-part-aracena-1
+* grupo 1
+* Curso escolar: 2022/2023
+* Asignatura: Evolución y gestión de la configuración
+## Miembros del grupo: 
+* [apellidos, nombre](https://github.com/usuariogithub)
+* [apellidos, nombre](https://github.com/usuariogithub)
+* [apellidos, nombre](https://github.com/usuariogithub)
+* [apellidos, nombre](https://github.com/usuariogithub)
+* [apellidos, nombre](https://github.com/usuariogithub)
 
 # Nombre del proyecto: decide-part-aracena-2
 * grupo 1
@@ -9,6 +19,17 @@
 * [Salgado Bravo, Laura](https://github.com/lausalbra)
 * [Sánchez Rodríguez, Manuel](https://github.com/mansanrod4)
 * [Sánchez Rodríguez, Oliva](https://github.com/olisanrod)
+
+# Nombre del proyecto: decide-part-aracena-3
+* grupo 1
+* Curso escolar: 2022/2023
+* Asignatura: Evolución y gestión de la configuración
+## Miembros del grupo: 
+* [apellidos, nombre](https://github.com/usuariogithub)
+* [apellidos, nombre](https://github.com/usuariogithub)
+* [apellidos, nombre](https://github.com/usuariogithub)
+* [apellidos, nombre](https://github.com/usuariogithub)
+* [apellidos, nombre](https://github.com/usuariogithub)
 
 # Resumen de total de reuniones empleadas en el equipo 
 * Total de reuniones entre los tres equipos: 6
