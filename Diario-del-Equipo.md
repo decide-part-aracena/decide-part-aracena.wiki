@@ -1,0 +1,64 @@
+
+# Nombre del proyecto: decide-part-aracena-2
+* grupo 1
+* Curso escolar: 2022/2023
+* Asignatura: Evolución y gestión de la configuración
+## Miembros del grupo: 
+* [García Bohórquez, José Ignacio](https://github.com/josgarboh)
+* [Qazza Cevallos, Aisha Doris](https://github.com/aisqazcev)
+* [Salgado Bravo, Laura](https://github.com/lausalbra)
+* [Sánchez Rodríguez, Manuel](https://github.com/mansanrod4)
+* [Sánchez Rodríguez, Oliva](https://github.com/olisanrod)
+
+# Resumen de total de reuniones empleadas en el equipo 
+* Total de reuniones entre los tres equipos: 6
+* Total de reuniones equipo individual: 4
+* Total de reuniones presenciales: 1
+* Total de reuniones virtuales: 5
+* Total de tiempo empleado en reuniones presenciales: 1
+* Total de tiempo empleado en reuniones virtuales: 12
+
+# Actas de acuerdos de las reuniones en las que se tomaron decisiones importantes
+## ACTA 2022-01
+* Asistentes: TODOS
+* Fecha: 20/10/2022
+* Acuerdos tomados:
+  * Acuerdo 2022-01-01: redacción del acuerdo del acta fundacional.
+  * Acuerdo 2022-01-02: redacción de la propuesta sobre los incrementos a implementar.
+  * Acuerdo 2022-01-03: acordar la gestión de ramas.
+  * Acuerdo 2022-01-04: preparar reunión con David Benavides para la propuesta.
+
+## ACTA 2022-02
+* Asistentes: Representante de cada equipo y el coordinador de proyecto.
+* Fecha: 24/10/2022
+* Acuerdos tomados:
+  * Acuerdo 2022-02-01: validación de la propuesta sobre los incrementos a realizar por los tres equipos.
+  * Acuerdo 2022-02-02: usar cualquier política de gestión de ramas mientras detallemos la razón de su uso y las consecuencias de aplicarla.
+
+## ACTA 2022-03
+* Asistentes: TODOS
+* Fecha: 27/10/2022
+* Acuerdos tomados:
+  * Acuerdo 2022-03-01: definición de la política de incidencias. 
+  * Acuerdo 2022-03-02: definición de la política de commits.
+  * Acuerdo 2022-03-03: definición de la política de pull requests.
+  * Acuerdo 2022-03-04: reparto de issues.
+
+## ACTA 2022-04
+* Asistentes: TODOS
+* Fecha: 14/11/2022
+* Acuerdos tomados:
+  * Acuerdo 2022-04-01: . 
+
+## ACTA 2022-05
+* Asistentes: TODOS
+* Fecha: 20/11/2022
+* Acuerdos tomados:
+  * Acuerdo 2022-05-01: . 
+
+## ACTA 2022-06
+* Asistentes: TODOS
+* Fecha: 23/11/2022
+* Acuerdos tomados:
+  * Acuerdo 2022-06-01: . 
+
