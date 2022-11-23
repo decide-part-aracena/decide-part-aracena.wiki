@@ -25,10 +25,10 @@
 * Curso escolar: 2022/2023
 * Asignatura: Evolución y gestión de la configuración
 ## Miembros del grupo: 
-* [apellidos, nombre](https://github.com/usuariogithub)
-* [apellidos, nombre](https://github.com/usuariogithub)
-* [apellidos, nombre](https://github.com/usuariogithub)
-* [apellidos, nombre](https://github.com/usuariogithub)
+* [Álvarez Campanón, Juan José](https://github.com/juaalvcam)
+* [Cerrato Sánchez, Luís](https://github.com/luicersan)
+* [Gutiérrez Contreras, Ernesto](https://github.com/erngutcon)
+* [Ramiro Fernández, Marina](https://github.com/marramfer12)
 * [Suarez David, Ruben](https://github.com/rubsuadav)
 
 # Resumen de total de reuniones empleadas en el equipo 
