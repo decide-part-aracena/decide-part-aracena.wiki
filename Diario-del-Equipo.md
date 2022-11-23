@@ -81,5 +81,4 @@
 * Asistentes: TODOS
 * Fecha: 23/11/2022
 * Acuerdos tomados:
-  * Acuerdo 2022-06-01: . 
-
+  * Acuerdo 2022-06-01: Hacer el despliegue 24/11/2022 a las 18:00. 
