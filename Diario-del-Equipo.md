@@ -29,7 +29,7 @@
 * [apellidos, nombre](https://github.com/usuariogithub)
 * [apellidos, nombre](https://github.com/usuariogithub)
 * [apellidos, nombre](https://github.com/usuariogithub)
-* [apellidos, nombre](https://github.com/usuariogithub)
+* [Suarez David, Ruben](https://github.com/rubsuadav)
 
 # Resumen de total de reuniones empleadas en el equipo 
 * Total de reuniones entre los tres equipos: 6
