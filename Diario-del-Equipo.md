@@ -29,7 +29,7 @@
 * [Cerrato Sánchez, Luís](https://github.com/luicersan)
 * [Gutiérrez Contreras, Ernesto](https://github.com/erngutcon)
 * [Ramiro Fernández, Marina](https://github.com/marramfer12)
-* [Suarez David, Ruben](https://github.com/rubsuadav)
+* [Suárez David, Rubén](https://github.com/rubsuadav)
 
 # Resumen de total de reuniones empleadas en el equipo 
 * Total de reuniones entre los tres equipos: 6
