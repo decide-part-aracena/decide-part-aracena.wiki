@@ -69,7 +69,7 @@
 * Asistentes: TODOS
 * Fecha: 14/11/2022
 * Acuerdos tomados:
-  * Acuerdo 2022-04-01: . 
+  * Acuerdo 2022-04-01: Reparto de la documentación y configuración de CODACY. 
 
 ## ACTA 2022-05
 * Asistentes: TODOS
