@@ -1,16 +1,16 @@
 # Nombre del proyecto: decide-part-aracena-1
-* grupo 1
+* Grupo 1
 * Curso escolar: 2022/2023
 * Asignatura: Evolución y gestión de la configuración
 ## Miembros del grupo: 
-* [apellidos, nombre](https://github.com/usuariogithub)
-* [apellidos, nombre](https://github.com/usuariogithub)
-* [apellidos, nombre](https://github.com/usuariogithub)
-* [apellidos, nombre](https://github.com/usuariogithub)
-* [apellidos, nombre](https://github.com/usuariogithub)
+* [Carrasco Núñez, Alejandro](https://github.com/alecarnun)
+* [Delgado Sánchez, José María](https://github.com/Josdelsan)
+* [López Durán, Noelia](https://github.com/lNoelia)
+* [Molina Arregui, Rosa María ](https://github.com/rosmolarr)
+* [Nadal García, Ricardo](https://github.com/Rick3600)
 
 # Nombre del proyecto: decide-part-aracena-2
-* grupo 1
+* Grupo 1
 * Curso escolar: 2022/2023
 * Asignatura: Evolución y gestión de la configuración
 ## Miembros del grupo: 
@@ -21,7 +21,7 @@
 * [Sánchez Rodríguez, Oliva](https://github.com/olisanrod)
 
 # Nombre del proyecto: decide-part-aracena-3
-* grupo 1
+* Grupo 1
 * Curso escolar: 2022/2023
 * Asignatura: Evolución y gestión de la configuración
 ## Miembros del grupo: 
