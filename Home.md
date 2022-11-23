@@ -11,7 +11,7 @@ Welcome to the decide-part-aracena wiki!
 ***
 # FORMATO DE COMMITS.
  Los commits se realizarán siguiendo este formato:
-       <tipo> #<incidenciaId>: <descripcion>
+       \<tipo> #<incidenciaId>: <descripcion>
  --------------------------------------------------
  El tipo debe ser una de las siguientes opciones
    feat : Cuando se introduce una funcionalidad
