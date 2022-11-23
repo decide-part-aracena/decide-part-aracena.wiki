@@ -9,9 +9,10 @@
 
 
 ***
-# FORMATO DE COMMITS.
+## FORMATO DE COMMITS.
  Los commits se realizarán siguiendo este formato:
-       \<tipo> #\<incidenciaId>: \<descripcion>
+
+       <tipo> #<incidenciaId>: <descripcion>
  --------------------------------------------------
  El tipo debe ser una de las siguientes opciones:
 
