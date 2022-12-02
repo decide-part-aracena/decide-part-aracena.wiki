@@ -127,11 +127,11 @@ Descripcion debe ser una descripcion breve de lo realizado
 
               MAYOR.MENOR.PARCHE
  --------------------------------------------------
-  *La versión MAYOR será incrementada cuando se realice un cambio que la vuelva incompatible con la API.
+  * La versión MAYOR será incrementada cuando se realice un cambio que la vuelva incompatible con la API.
 
-  *La versión MENOR será incrementada cuando se añada una  o mas funcionalidades compatible con versiones anteriores.
+  * La versión MENOR será incrementada cuando se añada una  o mas funcionalidades compatible con versiones anteriores.
 
-  *La versión PARCHE se incrementara cuando se reparen errores y siga siendo compatible con versiones anteriores.
+  * La versión PARCHE se incrementara cuando se reparen errores y siga siendo compatible con versiones anteriores.
 
  Adicionalmente se podrá hacer uso de etiquetas para prelanzamientos:
- *Alpha : En el caso en el que no sea considerada una versión estable.
+ * Alpha : En el caso en el que no sea considerada una versión estable.
