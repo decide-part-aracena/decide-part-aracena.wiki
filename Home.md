@@ -115,8 +115,23 @@ Desarrollo: rama y pull request asociada a la incidencia.
 
    * test : Cuando se introduce, refactoriza o modifican tests
 
-   * refactor : Cuando se refactoriza codigo en produccion
+   * refactor : Cuando se refactoriza código en producción
 
  IncidenciaId debe ser la incidencia asociada a la issue realizada
 
 Descripcion debe ser una descripcion breve de lo realizado 
+
+***
+## GESTIONADO DE VERSIONES.
+ Las versiones de la aplicación se realizarán de la siguiente forma:
+
+              MAYOR.MENOR.PARCHE
+ --------------------------------------------------
+  *La versión MAYOR será incrementada cuando se realice un cambio que la vuelva incompatible con la API.
+
+  *La versión MENOR será incrementada cuando se añada una  o mas funcionalidades compatible con versiones anteriores.
+
+  *La versión PARCHE se incrementara cuando se reparen errores y siga siendo compatible con versiones anteriores.
+
+ Adicionalmente se podrá hacer uso de etiquetas para prelanzamientos:
+ *Alpha : En el caso en el que no sea considerada una versión estable.
