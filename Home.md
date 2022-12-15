@@ -19,7 +19,7 @@ nombrada con el uvus de cada miembro. Por lo tanto, tenemos un total de 17 ramas
 En esta sección se detalla el contenido que tiene cada rama:
 
 - **Main**: Aquí se incluirá todo el contenido de develop una vez hecha la revisión del código de dicha rama y realizada la release correspondiente.
-- **Develop**: Aquí se irá incluyendo el contenido de cada rama de trabajo una vez echo el trabajo de cada miembro del equipo. La manera de subir el contenido a la rama
+- **Develop**: Aquí se irá incluyendo el contenido de cada rama de trabajo una vez hecho el trabajo de cada miembro del equipo. La manera de subir el contenido a la rama
 develop se explica en la sección 4 de dicho documento.
 - **Rama de trabajo por cada miembro del equipo:** El contenido de estas ramas se basa en las features que realiza cada integrante del equipo de proyecto.
 
