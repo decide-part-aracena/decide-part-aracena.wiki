@@ -65,6 +65,7 @@ Etiquetas: El equipo decidió crear etiquetas personalizadas para agrupar las in
 * Autenticación.
 * Censo.
 * Visualización.
+* Voting.
 
 Además, se añadieron las siguientes:
 
