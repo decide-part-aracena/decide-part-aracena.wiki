@@ -135,4 +135,6 @@ Descripcion debe ser una descripcion breve de lo realizado
   * La versión PARCHE se incrementara cuando se reparen errores y siga siendo compatible con versiones anteriores.
 
  Adicionalmente se podrá hacer uso de etiquetas para prelanzamientos:
- * Alpha : En el caso en el que no sea considerada una versión estable.
+ * alpha : En el caso en el que se hayan agregado nuevas características pero no sea considerada una versión estable.
+ * beta : Esta etapa sigue a la anterior, y es en la que se eliminan errores activamente.
+ * release : Etapa en donde se han quitado todos los errores importantes. En esta etapa no se añadiría ninguna etiqueta.
