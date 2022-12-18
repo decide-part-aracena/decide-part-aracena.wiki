@@ -96,3 +96,60 @@ El equipo ha desarrollado funcionalidades adicionales a la aplicación, que se h
 * Ordenación de votaciones por parámetros. 
 * Mostrar información relevante, en tiempo real, de votaciones: se indica el número de usuarios presentes en el censo y el porcentaje de participación del mismo. 
 * Visualización de resultados para las nuevas votaciones con varias preguntas: adaptación del módulo visualizer al nuevo sistema de votación. 
+
+## Visión global del proceso de desarrollo
+La finalidad de este apartado consiste en dar una explicación sobre el procedimiento seguido para desarrollar cada incremento necesario y conseguir así aportar valor al proyecto.
+
+El procedimiento seguido es el mismo para todos los incrementos y para todos los miembros tanto de este equipo, como de los otros dos con los que nos hemos integrado, es decir, decide-part-Aracena 1 y 2. A su vez, este mismo procedimiento, es el que se utiliza para la gestión de incidencias. En el momento que algún miembro los equipos part detecta una incidencia, crea una issue y se la asigna a la persona o las personas que deben encargarse de solucionarla.
+
+La primera decisión conjunta que tomamos fueron las tareas asignadas a cada equipo part. A partir de aquí, cada equipo por su parte se encarga de asignar esas tareas entre los miembros que lo componen, y para ello, se siguen los pasos detallados a continuación:
+
+1. Crear una issue que especifique el objetivo del incremento. Para ello, accedemos al menú issue desde el panel del repositorio en github. Clicamos en añadir nueva issue. Es importante que a esta se le asigne un título y una descripción explicativa, de forma que todo el mundo sea capaz de comprenderla. De la misma forma, habría que añadirle una etiqueta para lo el equipo decidió crear etiquetas personalizadas para agrupar las incidencias en función del subsistema al que se le va a hacer un incremento. Por ejemplo: Autenticación, Censo, Visualización. Además de Epic, para issues que son necesarias dividir para su mejor y correcta implementación. Documentation, para tareas de documentación del proyecto y CI/CD para tareas que tienen que ver con la integración continua.
+Ésta issue es asignada a un miembro, a un proyecto, y a un mileston para que esté hecha antes de una fecha determinada de entrega. También se establece el estado en el que se encuentra dentro del proyecto.
+
+2. Una vez creada la issue correspondiente el miembro del equipo asignado puede disponerse a trabajar en dicha funcionalidad desde su rama de trabajo.
+
+3. Mientras desarrolla la funcionalidad, puede hacer tantos commit como necesite a su rama local, y a la rama remota siempre que no ocasione conflictos. 
+
+4. Cuando tiene la funcionalidad completada y comprueba que funciona adecuadamente debe hacer pull-request a develop, corregir los conflictos, si surgen, y agregar uno o varios revisores.
+
+5. Por último, una vez revisada la pull-request puede ser mergeada con develop para agregar los cambios.
+
+
+El código desarrollado debe ser probado mediantes test, entre los que decidimos usar pruebas basadas en valores límites, errores conocidos y pruebas de CRUD.
+
+El proceso de gestión del código de nuestro proyecto ha sido realizado mediante Github, siguiendo la estrategia de metodología GitFlow con la idea de mejorar la organización de las ramas. 
+
+Se ha creado un repositorio al que tienen acceso todos los miembros del equipo  decide-part-Aracena. El repositorio ha sido forkeado sobre el repositorio original de AndresJR/decide-23. En nuestro repositorio se han creado varias ramas para organizar el trabajo: Master, develop y una rama de cada miembro nombrada por con su uvus. 
+
+El proyecto decide-part-aracena consta de una estructuración basada en la anidación de las ramas.
+
+A partir de las rama Master, se tiene la rama develop que contará con todos las features estables,para posteriormente realizar una pull request a la Master. El contenido de cada rama es el siguiente:
+
+Master: Aquí se incluirá todo el contenido de develop una vez hecha la revisión del código de dicha rama para poder realizar la release correspondiente.
+
+Develop: Aquí se irá incluyendo el contenido de ramas estables una vez hecho el trabajo de cada miembro del equipo para posteriormente realizar una pull request a la Master.
+
+Rama de trabajo por cada miembro del equipo: El contenido de estas ramas se basa en las features que realiza cada integrante del equipo de proyecto.
+
+Por tanto, una vez que se finaliza con el incremento de la forma detallada anteriormente, se da por finalizada su ejecución y se quedará a la espera de que en la rama develop se encuentren el resto de incrementos para poder realizar la pull-request a master y llevar a cabo la realese correspondiente para proceder a la entrega.
+
+Cabe destacar el acuerdo tomado por todos los equipos de decide-part-aracena, que consiste en no dejar ramas estancadas, sino ir actualizando lo antes posible a la rama develop. Lo que reduce el alcance de los cambios y hace más fácil identificar conflictos.
+
+Además, cada miembro debe asegurarse de que lo que sube compila correctamente, y si en algún momento alguien “rompe” la rama principal, su arreglo es prioritario.
+Para automatizar las pruebas mencionadas anteriormente el diseño de pruebas de las vistas se ha utilizado la herramienta Selenium. Antes de unir el código desarrollado, se prueba automáticamente el sistema con las herramientas siguientes:
+
+Codacy: análisis continuo del código y estado de pruebas, analiza cada rama al realizar una pull-request.
+
+GitActions: reduce la cadena de trabajo, es un procedimiento automatizado que se añade al repositorio y permite hacer build, test, package, release o deploy de un proyecto dentro de github.
+
+Docker: sirve para ejecutar una aplicación dentro de contenedores. Permite mejorar el proceso de integración ya que tiene un despliegue rápido y uniforme, es decir, siempre sobre el mismo entorno de pruebas.
+
+En cuanto al despliegue, lo hemos hecho tanto en local, como usando la herramienta docker que permite mejorar el proceso de integración ya que tiene un despliegue rápido y uniforme, es decir, siempre bajo las mismas condiciones del entorno de pruebas. 
+
+De docker hemos refactorizado algunos aspectos como la imagen base debido a problemas con algunas dependencias y la estructura de la carpeta. Ahora docker usa archivos locales en vez de hacer pull. 
+
+A su vez, tenemos un workflow que automatiza el despliegue en VPS y despliega la última versión de develop.
+
+
+
