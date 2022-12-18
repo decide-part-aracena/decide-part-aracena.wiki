@@ -99,7 +99,7 @@ EXPORTACIÓN DE CENSO <br>
 
 Se ha implementado un desplegable que permite exportar los datos del censo en diferentes formatos. Dentro de la exportación, podemos encontrar diversos métodos para exportar a distintos archivos (pdf, csv, ods, html…). 
 
-## Descripción del sistema (1.500 palabras aproximadamente)
+## Descripción del sistema
 
 Para la ejecución de este proyecto al ser un sistema donde se requiere el uso de interfaces de usuario, hemos seguido el patrón arquitectónico MVC. Dicho patrón es utilizado para separar el código por sus distintas responsabilidades, manteniendo distintas capas que se encargan de hacer una tarea muy concreta, lo que ofrece beneficios diversos. 
 La principal virtud de este es la separación del código en tres capas diferentes, Modelo Vistas y Controladores (MVC). Esto define una mejor estructura del programa e influye positivamente en la calidad, reusabilidad y mantenimiento del código.
