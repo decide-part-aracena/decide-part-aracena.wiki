@@ -1,4 +1,4 @@
-# Welcome to the decide-part-aracena wiki!
+# ¡ Bienvenid@ a la wiki del grupo decide-part-aracena!
 
 ***
 ## GESTIÓN DE RAMAS
