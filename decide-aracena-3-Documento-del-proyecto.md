@@ -28,7 +28,7 @@ Miembro del equipo | Horas | Commits | LoC | Test |        Issues        |     I
 Apellidos, nombre | HH | XX | YY | ZZ | II | Descripción breve
 Cerrato Sánchez, Luis | 45 | 17 | 147 | 4 | 3 | Frontend de votación con varias preguntas
 Suárez David, Rubén | 60 | 22 | 293 | 10 | 6 | Frontend de administración de censos
-Gutiérrez Contreras, Ernesto| 40 | 34 | 266| 9| 2| Exportación de censos
+Gutiérrez Contreras, Ernesto| 40 | 34 | 266| 9| 4 | Exportación de censos
 Álvarez Campanón, Juan José| 52 | 15| 381| 8| 3 | Ordenación y paginación de censos.
 Ramiro Fernández, Marina| 72 | 43 | 485 | 6 + 1 | 11 (#8, #70, #75, #82, #124, #127, #133, #139, #140, #146, #150)  | Importación de censo a partir de Excel
 TOTAL | 169| 121| 1572| 35| 25| -
@@ -50,7 +50,7 @@ A pesar de que ha realizado una tarea bastante absequible ha realizado la docume
 
 * Luis Cerrato Sánchez: Ha implemenetado el frontend de cabina de votación con varias preguntas, con los tests correspondientes, así como la documentación referente a la gestión de equipos. Ha asistido a varias reuniones de trabajo, así como la reuniones de release.
 * Juanjo: Ha implementado la paginación
-* Ernesto ?
+* Ernesto: Ha implementado la exportación del censo incluyendo la exportación a distintos tipos de archivos (pdf, ods, xls,...), con sus tests correspondientes. También ha realizado su parte de la documentación asignada. 
 
 ## Integración con otros equipos
 ## Resumen ejecutivo (800 palabras aproximadamente)
