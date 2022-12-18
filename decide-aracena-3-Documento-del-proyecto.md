@@ -25,7 +25,6 @@
 ## Indicadores del proyecto:
 Miembro del equipo | Horas | Commits | LoC | Test |        Issues        |     Incremento
 -- | -- | -- | -- | -- | -- | --
-Apellidos, nombre | HH | XX | YY | ZZ | II | Descripción breve
 Cerrato Sánchez, Luis | 45 | 17 | 147 | 4 | 3 | Frontend de votación con varias preguntas
 Suárez David, Rubén | 60 | 22 | 293 | 10 | 6 | Frontend de administración de censos
 Gutiérrez Contreras, Ernesto| 40 | 34 | 266| 9| 4 | Exportación de censos
