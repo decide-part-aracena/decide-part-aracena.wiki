@@ -322,6 +322,17 @@ LOGIN_URL = '/authentication/loginuser'
 ```
 Finalmente crearemos las apis, las configuraremos y añadiremos los secretos a secrets_settings.py
 
+Ahora es el momento de probar la funcionalidad, seguiremos los pasos que sean necesarios y comprobaremos que todo funciona tal y como se espera. Para probar que se cumplen todos los requisitos, se harán test unitarios y test de vista. En este caso, ya que las APIs solo reciben peticiones de uris específicas y  los test se ejecutan cada vez eligiendo un puerto diferente sería imposible probar que al acceder a la página de inicio de sesión podemos realizar el proceso. La única opción que tendríamos sería la de mockear la respuesta, pero en este caso hemos visto que no tendría mucho sentido seguir esa lógica. Por tanto, hemos escrito test sobre qué pasos se deben seguir para probar estas funcionalidades “a mano” y así, permitir que esta funcionalidad se pueda testear de alguna forma.
+
+A continuación, añadiremos con git add * todos los cambios y haremos un commit siguiendo la plantilla. feat #6: Inicio de sesión con redes sociales. Crearemos una pull request a develop con título “Añadido inicio de sesión con redes sociales” y explicaremos en la descripción los cambios añadidos y cómo hacer uso de esta funcionalidad.
+
+![image](https://user-images.githubusercontent.com/80246352/208318949-3c388297-d60c-4223-babf-99d26cbf5e88.png)
+
+Además comentaríamos cómo hacer uso de la funcionalidad. “Para acceder a estos cambios se debe ir a la página de inicio de sesión y elegir uno de los 3 proveedores, acceder al formulario y pulsar “Continuar” . Después iniciaremos sesión y permitiremos a la página haceros redirect y volveremos a la página de decide habiendo iniciado sesión.”
+
+Seleccionaremos a una persona de nuestro equipo para que revise esta pull request y cuando obtengamos el visto bueno de esta revisión y se pasen todos los checks de GitHub Actions podremos aceptar la pull request. Si esta pull request se acepta, se puede cerrar la incidencia y dar por terminada.
+
+
 ## Conclusiones y trabajo futuro
 
 Este proyecto ha sido el primer paso a nuestro futuro laboral, proyectos con más de 5 personas (en este caso 15), en el que hay que integrarse y trabajar sobre el mismo código  para producir un producto y ser entregado en una fecha con varios seguimientos. Hemos aprendido a mantener un orden, la importancia de dejar claro las plantillas tanto de commits, como de incidencias, así como establecer una gestión de ramas y una gestión de versiones. 
