@@ -72,7 +72,7 @@ A pesar de que ha realizado una tarea bastante absequible ha realizado la docume
 * Ernesto: Ha implementado la exportación del censo incluyendo la exportación a distintos tipos de archivos (pdf, ods, xls,...), con sus tests correspondientes. También ha realizado su parte de la documentación asignada. 
 
 ## Integración con otros equipos
-## Resumen ejecutivo (800 palabras aproximadamente)
+## Resumen ejecutivo
 Se sintetizará de un vistazo lo hecho en el trabajo y los datos fundamentales. Se usarán palabras para resumir el proyecto presentado. Contendrá, al menos la siguiente información:
 
 A continuación, describiremos con mayor detalle el proceso de desarrollo de las distintas funcionalidades, el sistema que conforman y el entorno donde hemos trabajado. Además, añadiremos un ejercicio de propuesta de cambio.
@@ -112,12 +112,6 @@ El flujo de trabajo sería:
 2.       El controlador se comunica tanto con modelos como con vistas.
 3.       En ocasiones las vistas pueden solicitar más información a los modelos.
 4.       Las vistas envían al usuario la salida.
-
-
-
-
-
-
 
 Como framework que utiliza este patrón arquitectónico en el que nos hemos basado, hemos usado django.
 Django es un framework web de alto nivel, escrito en Python, que permite el desarrollo rápido de sitios web seguros y mantenibles. Es gratis y de código abierto.
@@ -215,7 +209,7 @@ Exportación de censo:
 
 Esta funcionalidad nos permite poder exportar el listado de censos que tenemos en base de datos a los siguientes formatos csv, xls, yaml, json. Para el formato de json y pdf se abre una nueva ventana en el navegador de manera que en cada una aparecen los datos acorde a los formatos especificados, para los otros 2 se descarga un documento de manera que contiene los datos del listado de censos.
 
-## Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
+## Visión global del proceso de desarrollo
 
 El Proyecto Decide Part Aracena ha seguido de manera exhaustiva el proceso de integración continua de tal manera que durante este proceso de integración continua se han utilizado herramientas propias para la monitorización y controlación de dichas tareas de integración. Las herramientas utilizadas en la asignatura de evaluación y gestión de la configuración aplicadas a nuestro proyecto son:
 
@@ -291,7 +285,7 @@ cuyos valores son decide, decide, decide en ambos casos. Finalmente se aplican l
                     -	Activar el contenedor de Docker construyendo previamente la imagen Docker del decide creada a partir de la clonación del repositorio de Github descrito en el paso 2. <br>
                     -	Imprime por consola los logs de la aplicación pudiéndose ver las peticiones HTTP de tipo GET y POST que se hacen a la aplicación.</p>
 
-## Entorno de desarrollo (800 palabras aproximadamente)
+## Entorno de desarrollo
 
 En este documento se explicará el entorno de desarrollo utilizado por parte de los miembros del equipo y las distintas opciones que se han usado.
 La primera de ellas es el uso de una máquina virtual Ubuntu, versión 20.04 ó 22.04. Dichas máquinas virtuales eran creadas desde VirtualBox, aplicación la cual sirve para hacer máquinas virtuales con instalaciones de sistemas operativos. Esto quiere decir que, si tienes un ordenador con Windows, GNU/Linux o incluso macOS, puedes crear una máquina virtual con cualquier otro sistema operativo para utilizarlo dentro del que estés usando. Para el uso de estas, previamente tenías que descargar el ISO de Ubuntu e inicializarla desde la aplicación añadiéndole la configuración a tu gusto.
@@ -396,6 +390,16 @@ Gracias a herramientas, hasta el momento desconocidas para el grupo como Codacy,
 Al principio nos encontrábamos algo confusos con el tema de la integración continua ya que era una experiencia que no habíamos vivido de esta manera. Coordinarnos con otros grupos y sus formas de trabajar ha tenido sus subidas y bajadas ya que en muchos casos no disponíamos del tiempo suficiente como para reunirnos a resolver dudas concretas y otras cuestiones. A medida que avanzábamos nos íbamos dando cuenta de cómo había que actuar, de qué manera documentar las ocurrencias y qué debía de cumplir cada funcionalidad para que realmente estuvieran bien construidas e integradas.
 El equipo se lleva unas lecciones aprendidas que hasta ahora solo eran pinceladas, nuevas funcionalidades realizadas, conocimiento de un framework no utilizado anteriormente (django) y una gestión del personal y del proyecto espectaculares. Todo ello gracias al esfuerzo y a la implicación de todos los integrantes del equipo decide-part-aracena-3.
 
+MEJORAS
+
+A nuestro parecer, el proyecto conlleva un número de horas que serían mejor organizadas si desde el comienzo de la asignatura se construyeran los distintos equipos así como la asignación de la temática o módulos.
+En cuanto a las propuestas de futuro que no han sido desarrolladas en el sistema que se entrega podemos enumerar lo siguiente:
+
+Importación de censo a partir de archivos de formatos distintos al xlsx con desplegable.
+Importación de censo y creación de nuevas votaciones a partir del archivo subido.
+Más opciones de filtrado y ordenación del censo.
+Interfaz responsive de la cabina de votación para que funcione en dispositivos móviles.
+Accesibilidad en la cabina de votación.
 
 </body>
 </html>
