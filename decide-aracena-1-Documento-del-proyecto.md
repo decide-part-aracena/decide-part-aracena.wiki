@@ -1,6 +1,6 @@
 # Decide-part-aracena-1
 * Grupo 1 
-* Curso escolar: 2021/2022
+* Curso escolar: 2022/2023
 * Asignatura: Evolución y gestión de la configuración
 
 ## Miembros del equipo: 
@@ -61,7 +61,7 @@ Hemos sido quince participantes en el proyecto, con tres equipos en total formad
 Los cambios realizados por nuestro equipo específicamente han consistido en añadir funcionalidades para los módulos modificados comentados previamente. Específicamente se ha realizado el registro de usuario, el inicio de sesión de usuarios de diferentes maneras, entre las que se encuentran el inicio de sesion clásico, el inicio de sesión mediante redes sociales, siendo posible utilizar las cuentas de Facebook, Gmail y Discord,  y el inicio de sesión por email; también hemos realizado el cierre de sesión, un Frontend de administración de usuarios permitiendo realizar acciones de creación, borrado y edición; y modificaciones en las votaciones ya existentes, introduciendo votaciones de tipo Sí y No, poder aplicar la Ley D’Hont para el recuento y poder realizar múltiples preguntas por votación.  Sumado a estos cambios se han añadido los test correspondientes a estas funcionalidades para garantizar el fácil desarrollo a futuro.
 
 
-### Conclusiones y trabajo futuro 
+## Conclusiones y trabajo futuro 
 Este proyecto ha sido el primer paso a nuestro futuro laboral, proyectos con más de 5 personas (en este caso 15), en el que hay que integrarse y trabajar sobre el mismo código  para producir un producto y ser entregado en una fecha con varios seguimientos. Hemos aprendido a mantener un orden, la importancia de dejar claro las plantillas tanto de commits, como de incidencias, así como establecer una gestión de ramas y una gestión de versiones. 
 
 Como todos los proyectos hemos tenido nuestros problemas, personas que seguían las plantillas y se mantenían actualizados con la información de GitHub y personas que quizás estaban más descolgados y se han tenido que integrar en un menor tiempo al esperado. A pesar de esto hemos mantenido una comunicación constante que nos ha ayudado a solucionar todos los problemas. 
