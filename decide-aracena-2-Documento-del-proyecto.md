@@ -7,7 +7,7 @@ Qazza Cevallos, Aisha Doris | 68 | 36 | 405 | 10 | 10 | Frontend de questions (m
 Salgado Bravo, Laura | 69 | 41 | 483 | 13 | 8 | Frontend de voting: se pueden crear, iniciar, parar, recontar, editar, eliminar.
 Sánchez Rodríguez, Manuel | 69 | 37 | 352 | 6 | 12 | Documento de gestión de incidencias 
 Sánchez Rodríguez, Oliva | 68 | 32 | 306 | 7 | 8 | Integración funcionalidad pregunta Si/No en frontend de Question y ordenación de votaciones por parámetros.
-**TOTAL** | - |- | -| - *| 31 | -
+**TOTAL** | 340 |170 | 2008 | 42 | 41 | Funcionalidades descritas completadas
 
 
 | Author                 	|   loc |   coms |   fils |  distribution   |
@@ -62,7 +62,24 @@ Integración con otros equipos
 Equipos con los que se ha integrado y los motivos por lo que lo ha hecho y lugar en el que se ha dado la integración:
 
 Resumen ejecutivo (800 palabras aproximadamente)
-Se sintetizará de un vistazo lo hecho en el trabajo y los datos fundamentales. Se usarán palabras para resumir el proyecto presentado. Contendrá, al menos la siguiente información:
+Este documento hace referencia a la metodología de trabajo que hemos seguido y los incrementos que hemos llevado a cabo para mejorar la aplicación de Decide. Todo ello, ha sido desarrollado poniendo en práctica los conocimientos tanto teóricos como prácticos vistos en la asignatura.
+En nuestro caso, decidimos integrarnos con dos equipos más, para poder optar a una calificación más alta y para poder llevar a cabo la integración continua que es un tema bastante importante dentro de la asignatura de Evolución y Gestión de la Configuración.
+Nuestros incrementos han estado relacionados mayoritariamente con el subsistema de votaciones (voting), aunque también hemos tocado el módulo de visualización (visualizer). En estos subsistemas hemos añadido o mejorado en concreto los incrementos detallados a continuación:
+1. Fronted de voting: hemos realizado un frontend de voting en el cual se puede administrar las votaciones, podemos crearlas, iniciarlas, pararlas, realizar el recuento, eliminarlas y editarlas. Por otro lado, nos hemos encargado de la integración para que lo que el equipo decide-part-Aracena-1 había desarrollado, en relación a la elección del tipo de recuento en la votación, pueda funcionar correctamente.
+2. Frontend de question: se ha creado el frontend de administrador de questions en el cual se pueden añadir preguntas con varias respuestas y preguntas con respuestas concretas de Si o No en dicho frontend. En el panel de administrador de questions podemos eliminar las preguntas. Cabe destacar que con respecto a las preguntas de respuesta Si o No hemos sido nosotros los encargados de la integración con lo que había desarrollado el equipo decide-part-Aracena-1.
+3. Frontend de auth: se ha creado un frontend de auths para poder crearlas, eliminarlas y editarlas.
+4. Ordenación de votaciones: en el frontend de voting se ha habilitado un botón para realizar una ordenación de las votaciones por nombres, fecha de inicio y fecha de fin.
+5. Visualización de datos a través de gráficas: para el muestreado de datos una vez finalizada la votación se muestran varios tipos de gráfica dentro de la visualización.
+6. Visualización de resultados en los nuevos tipos de votación con varias preguntas.
+7. Visualización de datos relevantes en votaciones en tiempo real.
+8. Plantilla de la gestión de Incidencias.
+
+Con estos incrementos pretendemos agregar valor a la aplicación y añadir nuevas funcionalidades para cumplir con el objetivo y el enfoque establecido en un inicio.
+Para poder llevar a cabo el seguimiento y control del proyecto se ha utilizado la herramienta de Github en la cual hemos podido seguir el flujo de trabajo de cada una de las issues. Estas han sido creadas y asignadas a cada miembro antes de comenzar a desarrollar el proyecto. 
+Tenemos 5 estados: Todo, In Progress, Review, Testing y Done. Además, cabe destacar que hemos creado etiquetas personalizadas que se pueden añadir para identificar el subsistema afectado, entre otras cosas, además de las propias que ofrece la herramienta github. 
+Para el desarrollo del código hemos utilizado la herramienta Visual Studio Code. Comúnmente cada miembro del grupo ha trabajado de forma independiente con su tarea, pero dado el caso en el que algún miembro haya presentado algún problema que le impida avanzar, para evitar malgastar tiempo y agilizar el proceso de finalización de tareas con idea de llegar a la fecha de entrega con todas las  funcionalidades completas, se ha realizado reuniones con el grupo al completo o parte del grupo para intentar solucionarlo lo antes posible, por lo que consideramos que todos hemos participado de manera puntual en el resto de tareas aunque solo hayamos profundizado realmente en las que tenemos asignadas.
+Además, se ha integrado Codacy para automatizar el análisis de código cada vez que se hace una pull-request desde la rama de algún miembro hacia develop.
+
 
 Descripción del sistema (1.500 palabras aproximadamente)
 Se explicará el sistema desarrollado desde un punto de vista funcional y arquitectónico. Se hará una descripción tanto funcional como técnica de sus componentes y su relación con el resto de subsistemas. Habrá una sección que enumere explícitamente cuáles son los cambios que se han desarrollado para el proyecto.
