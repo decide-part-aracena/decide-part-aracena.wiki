@@ -9,11 +9,11 @@ La implicación fué calculada con una votación en secreto de todos los miembro
 
 | Miembro | Implicación |
 | ------------- | ------------- |
-| [García Bohórquez, José Ignacio](https://github.com/josgarboh)| 8 |
+| [García Bohórquez, José Ignacio](https://github.com/josgarboh)| 10 |
 | [Qazza Cevallos, Aisha Doris](https://github.com/aisqazcev) | 10 |
-| [Salgado Bravo, Laura](https://github.com/lausalbra) | 9.4 |
-| [Sánchez Rodríguez, Manuel](https://github.com/mansanrod4) | 9.4 |
-| [Sánchez Rodríguez, Oliva](https://github.com/olisanrod) | 9.4 |
+| [Salgado Bravo, Laura](https://github.com/lausalbra) | 10 |
+| [Sánchez Rodríguez, Manuel](https://github.com/mansanrod4) | 10 |
+| [Sánchez Rodríguez, Oliva](https://github.com/olisanrod) | 10 |
 
 Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- |
