@@ -18,6 +18,7 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 | Aisha                  	|	12 | 	14 |  	2 | 0.2/ 3.1/ 1.1   |
 | lau                    	|   204 | 	18 |  	9 | 3.2/ 3.9/ 5.2   |
 | lausalbra              	|   201 | 	12 | 	10 | 3.1/ 2.6/ 5.7   |
+| Laura                      |    78 |     11 |      1 | 1.2/ 2.4/ 0.6   |
 | mansanrod4             	|   349 | 	25 | 	10 | 5.4/ 5.5/ 5.7   |
 | Manuel Sánchez Rodríguez   | 	3 | 	12 |  	1 | 0.0/ 2.6/ 0.6   |
 | olisanrod              	|   306 | 	32 |  	8 | 4.7/ 7.0/ 4.6   |
