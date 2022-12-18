@@ -28,7 +28,7 @@ Miembro del equipo | Horas | Commits | LoC | Test |        Issues        |     I
 Apellidos, nombre | HH | XX | YY | ZZ | II | Descripción breve
 Cerrato Sánchez, Luis | 25 | 17 | 147 | 4 | 3 | Frontend de votación con varias preguntas
 Suárez David, Rubén | 33 | 22 | 293 | 10 | 6 | Frontend de administración de censos
-Ramiro Fernández, Marina| 42 | 43 | 485 | 6 + 1 | 11 (#8, #70, #75, #82, #124, #127, #133, #139, #140, #146, #150)  | Importación de censo a partir de Excel
+Ramiro Fernández, Marina| 52 | 43 | 485 | 6 + 1 | 11 (#8, #70, #75, #82, #124, #127, #133, #139, #140, #146, #150)  | Importación de censo a partir de Excel
 TOTAL | tHH | tXX | tYY | tZZ | tII | Descripción breve
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma:
