@@ -2,11 +2,11 @@
 
 Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- |
-García Bohórquez, José Ignacio | HH | 24 | 462 | 6 | 3 | Visualización de resultados en gráficas
-Qazza Cevallos, Aisha Doris | HH | 36 | 405 | 11 | 10 | Frontend de questions (múltiples respuestas) y auth: crear, listar y borrar.
-Salgado Bravo, Laura | HH | 41 | 483 | 13 | 8 | Frontend de voting: se pueden crear, iniciar, parar, recontar, editar, eliminar.
-Sánchez Rodríguez, Manuel | HH | 37 | 352 | ZZ | 12 | Documento de gestión de incidencias 
-Sánchez Rodríguez, Oliva | HH | 32 | 306 | 7 | 8 | Integración funcionalidad pregunta Si/No en frontend de Question y ordenación de votaciones por parámetros.TOTAL | tHH | tXX | tYY | tZZ | 41 | Descripción breve
+García Bohórquez, José Ignacio | 66 | 24 | 462 | 6 | 3 | Visualización de resultados en gráficas
+Qazza Cevallos, Aisha Doris | 68 | 36 | 405 | 10 | 10 | Frontend de questions (múltiples respuestas) y auth: crear, listar y borrar.
+Salgado Bravo, Laura | HH | 69 | 483 | 13 | 8 | Frontend de voting: se pueden crear, iniciar, parar, recontar, editar, eliminar.
+Sánchez Rodríguez, Manuel | 65 | 37 | 352 | 6 | 12 | Documento de gestión de incidencias 
+Sánchez Rodríguez, Oliva | 68 | 32 | 306 | 7 | 8 | Integración funcionalidad pregunta Si/No en frontend de Question y ordenación de votaciones por parámetros.TOTAL | tHH | tXX | tYY | tZZ | 41 | Descripción breve
 
 
 | Author                 	|   loc |   coms |   fils |  distribution   |
