@@ -55,7 +55,7 @@ Se sintetizará de un vistazo lo hecho en el trabajo y los datos fundamentales. 
 
 A continuación, describiremos con mayor detalle el proceso de desarrollo de las distintas funcionalidades, el sistema que conforman y el entorno donde hemos trabajado. Además, añadiremos un ejercicio de propuesta de cambio.
 Partimos de que cada integrante ha realizado un incremento diferente para el Decide original del que hicimos fork. Nuestro equipo (decide-part-aracena-3) se ha centrado en el módulo de censo, creando 5 tareas individuales: <br>
-FRONTEND DE CABINA DE VOTACIÓN CON VARIAS PREGUNTAS
+FRONTEND DE CABINA DE VOTACIÓN CON VARIAS PREGUNTAS <br>
 Se ha implementado el frontend de la cabina de votación para votaciones con varias preguntas. Al acceder a la cabina de votación, primero se inicia sesión con el usuario a votar, y después  se pueden escoger diferentes opciones para las preguntas previamente creadas. <br>
 FRONTEND DE ADMINISTRACIÓN DE CENSO (CRUD) <br>
 Se ha implementado un CRUD de los datos de censo. La funcionalidad se centra en la creación de censo, su listado y la eliminación o actualización del par votación-votante. En la vista se muestran los datos mediante una tabla cuya cabecera es una tabla que pone voter_id y voting_id
