@@ -9,7 +9,7 @@ La implicación fué calculada con una votación en secreto de todos los miembro
 
 | Miembro | Implicación |
 | ------------- | ------------- |
-| [Carrasco Nuñez, Alejandro](https://github.com/alecarnun) | 8 |
+| [Carrasco Núñez, Alejandro](https://github.com/alecarnun) | 8 |
 | [Delgado Sánchez, José María](https://github.com/Josdelsan) | 10 |
 | [López Durán, Noelia](https://github.com/lNoelia) | 9.4 |
 | [Molina Arregui, Rosa María](https://github.com/rosmolarr) | 9.4 |
