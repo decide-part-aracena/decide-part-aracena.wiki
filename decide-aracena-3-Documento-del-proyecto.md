@@ -276,18 +276,22 @@ cuyos valores son decide, decide, decide en ambos casos. Finalmente se aplican l
 Debe explicar cuál es el entorno de desarrollo que ha usado, cuáles son las versiones usadas y qué pasos hay que seguir para instalar tanto su sistema como los subsistemas relacionados para hacer funcionar el sistema al completo. Si se han usado distintos entornos de desarrollo por parte de distintos miembros del grupo, también debe referenciarlo aquí.
 
 ## Ejercicio de propuesta de cambio
-Se presentará un ejercicio con una propuesta concreta de cambio en la que a partir de un cambio que se requiera, se expliquen paso por paso (incluyendo comandos y uso de herramientas) lo que hay que hacer para realizar dicho cambio. Debe ser un ejercicio ilustrativo de todo el proceso de evolución y gestión de la configuración del proyecto.
 
-## Conclusiones y trabajo futuro
-
-	A nuestro parecer, el proyecto conlleva un número de horas que serían mejor organizadas si desde el comienzo de la asignatura se construyeran los distintos equipos así como la asignación de la temática o módulos.
-	En cuanto a las propuestas de futuro que no han sido desarrolladas en el sistema que se entrega podemos enumerar lo siguiente:
-
+A nuestro parecer, el proyecto conlleva un número de horas que serían mejor organizadas si desde el comienzo de la asignatura se construyeran los distintos equipos así como la asignación de la temática o módulos.
+En cuanto a las propuestas de futuro que no han sido desarrolladas en el sistema que se entrega podemos enumerar lo siguiente:
 Importación de censo a partir de archivos de formatos distintos al xlsx con desplegable.
 Importación de censo y creación de nuevas votaciones a partir del archivo subido.
 Más opciones de filtrado y ordenación del censo.
 Interfaz responsive de la cabina de votación para que funcione en dispositivos móviles.
 Accesibilidad en la cabina de votación.
+
+## Conclusiones y trabajo futuro
+
+Desde el inicio, tanto el equipo decide-part-aracena como la subdivisión (grupo 3), hemos llevado a cabo una metodología bastante sencilla y eficaz para la gestión de los equipos, del código y de las incidencias. A pesar de ello, y como era de esperar, han surgido diferentes problemas y conflictos que se han resuelto de manera razonable y cumpliendo con los hitos impuestos. Gracias a las reuniones prácticamente diarias del subgrupo y a la subida periódica del código, todos hemos estado actualizados y al tanto de lo que se había concluido, las nuevas issues y las incidencias ocurridas. 
+Gracias a herramientas, hasta el momento desconocidas para el grupo como Codacy, teníamos una referencia más que nos ayudaba a tener mejores prácticas. Todo ello teniendo a GitHub como base, conforman un registro de recursos útiles para la gestión del código, las distintas ramas y su integración.
+Al principio nos encontrábamos algo confusos con el tema de la integración continua ya que era una experiencia que no habíamos vivido de esta manera. Coordinarnos con otros grupos y sus formas de trabajar ha tenido sus subidas y bajadas ya que en muchos casos no disponíamos del tiempo suficiente como para reunirnos a resolver dudas concretas y otras cuestiones. A medida que avanzábamos nos íbamos dando cuenta de cómo había que actuar, de qué manera documentar las ocurrencias y qué debía de cumplir cada funcionalidad para que realmente estuvieran bien construidas e integradas.
+El equipo se lleva unas lecciones aprendidas que hasta ahora solo eran pinceladas, nuevas funcionalidades realizadas, conocimiento de un framework no utilizado anteriormente (django) y una gestión del personal y del proyecto espectaculares. Todo ello gracias al esfuerzo y a la implicación de todos los integrantes del equipo decide-part-aracena-3.
+
 
 </body>
 </html>
