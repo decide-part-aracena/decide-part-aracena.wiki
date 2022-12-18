@@ -60,25 +60,25 @@ En la aplicación, el administrador puede proponer unas votaciones, con cuestion
 La aplicación se ha diseñado principalmente en Python, también en JavaScript para la creación de vistas y HTML. El funcionamiento del sistema se basa en el uso de módulos desarrollados en el framework de Django, estos módulos están relacionados entre sí.
 
 Los subsistemas que componen la aplicación son los siguientes: 
-Autenticación: Permite el registro de nuevos usuarios, así como el acceso a la aplicación y a las votaciones.
-Censo: Los censos permiten determinar qué usuarios pueden votar en determinadas votaciones y quienes no.
-Votaciones: la votación puede definir una o varias preguntas, con diferente número de opciones y diferentes configuraciones. Puede ser una votación simple como elección múltiple. 
-Cabina de votación: Interfaz para votar. Este subsistema se encarga de mostrar la interfaz de voto de una votación en concreto, permitiendo al votante votar de forma sencilla. 
-Almacenamiento de votos: los votos se almacenan de forma cifrada en una base de datos, donde tenemos la relación directa de votante y voto. No se puede saber la intención de voto puesto que el voto está cifrado en la base de datos, pero sí tendremos la información de quién ha votado y quién no. 
-Recuento: Post-procesado: Una vez realizado el recuento, tenemos una lista de números, este subsistema de encarga de traducir esa lista de números a un resultado coherente con el tipo de votación.
+* Autenticación: Permite el registro de nuevos usuarios, así como el acceso a la aplicación y a las votaciones.
+* Censo: Los censos permiten determinar qué usuarios pueden votar en determinadas votaciones y quienes no.
+* Votaciones: la votación puede definir una o varias preguntas, con diferente número de opciones y diferentes configuraciones. Puede ser una votación simple como elección múltiple. 
+* Cabina de votación: Interfaz para votar. Este subsistema se encarga de mostrar la interfaz de voto de una votación en concreto, permitiendo al votante votar de forma sencilla. 
+* Almacenamiento de votos: los votos se almacenan de forma cifrada en una base de datos, donde tenemos la relación directa de votante y voto. No se puede saber la intención de voto puesto que el voto está cifrado en la base de datos, pero sí tendremos la información de quién ha votado y quién no. 
+* Recuento: Post-procesado: Una vez realizado el recuento, tenemos una lista de números, este subsistema de encarga de traducir esa lista de números a un resultado coherente con el tipo de votación.
 Por ejemplo, si es una votación de tipo simple, simplemente habrá que contar el número de veces que aparece cada opción y se dará como ganadora la opción con más opciones. Este subsistema también es el encargado de aplicar diferentes reglas a los resultados, por ejemplo, aplicar reglas de paridad, ley d'Hondt, etc.
-Visualización de resultados
-Autenticación
-Base: Este módulo contiene información básica del modelo de la base de datos como las claves y las autenticaciones de votación.
-Cabina: Con esta aplicación se pueden realizar los votos en la aplicación, accediendo a las votaciones mediante un enlace.
-Censo: Los censos permiten determinar qué usuarios pueden votar en determinadas votaciones y quienes no.
-Gateway: Un módulo que ofrece un servicio de API de la aplicación de Decide.
-Mixnet: Aplicación que ofrece servicios de encriptado y desencriptado de votos, para mantener a los votantes en el anonimato.
-Post-procesado: Permite realizar un recuento de los votos para obtener los resultados finales de una votación.
-Almacenamiento: Aquí se mantienen guardados todos los votos de la aplicación.
-Visualización: Este módulo ofrece una representación de los votos en una tabla, para saber la opción ganadora.
-Votación: Contiene la información relativa a las votaciones y a las preguntas que se realizan en ellas.
-Cada módulo se encuentra en carpetas específicas del proyecto. 
+* Visualización de resultados
+* Autenticación
+* Base: Este módulo contiene información básica del modelo de la base de datos como las claves y las autenticaciones de votación.
+* Cabina: Con esta aplicación se pueden realizar los votos en la aplicación, accediendo a las votaciones mediante un enlace.
+* Censo: Los censos permiten determinar qué usuarios pueden votar en determinadas votaciones y quienes no.
+* Gateway: Un módulo que ofrece un servicio de API de la aplicación de Decide.
+* Mixnet: Aplicación que ofrece servicios de encriptado y desencriptado de votos, para mantener a los votantes en el anonimato.
+* Post-procesado: Permite realizar un recuento de los votos para obtener los resultados finales de una votación.
+* Almacenamiento: Aquí se mantienen guardados todos los votos de la aplicación.
+* Visualización: Este módulo ofrece una representación de los votos en una tabla, para saber la opción ganadora.
+* Votación: Contiene la información relativa a las votaciones y a las preguntas que se realizan en ellas.
+* Cada módulo se encuentra en carpetas específicas del proyecto. 
 
 A continuación se detalla el funcionamiento del sistema Decide, este sistema se centra principalmente en el módulo de votación que permite crear, modificar y borrar votaciones, además de hacer recuentos, visualizaciones a partir de otros módulos. A partir de una cuenta de administrador se pueden consultar los elementos de la base de datos, así como crearlos, editarlos y eliminarlos. Un administrador, además, podrá dar autorización a otros usuarios para poder realizar algunas acciones, como votar comúnmente. 
 La relación entre los distintos subsistemas es visible durante la creación de una votación, ya que para ello un usuario ya registrado, y con permisos suficientes, puede crear una Auth, esta es una autenticación para alojar la votación en una URL específica, dada por el usuario. Una vez creada esta Auth, con su nombre y URL, se creará las cuestiones que formarán parte de la votación, a la hora de crearlas se deberá indicar una descripción de estas y unas opciones, estás podrán ser múltiples o de tipo sí o no . A continuación, se podrá crear la votación, en esta el administrador podrá rellenar en un formulario de la pregunta, escoger el número de cuestiones necesarias y auth que se desee.
