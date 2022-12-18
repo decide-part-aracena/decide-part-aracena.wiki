@@ -340,11 +340,11 @@ Este proyecto ha sido el primer paso a nuestro futuro laboral, proyectos con má
 Como todos los proyectos hemos tenido nuestros problemas, personas que seguían las plantillas y se mantenían actualizados con la información de GitHub y personas que quizás estaban más descolgados y se han tenido que integrar en un menor tiempo al esperado. A pesar de esto hemos mantenido una comunicación constante que nos ha ayudado a solucionar todos los problemas. 
 
 Como propuestas sobre mejoras para el año que viene nos gustaría añadir: 
-Interfaz de votación vía Discord.
-Visualización de resultados en Discord.
-Páginas de usuarios (para poder comprobar y/o modificar tus datos).
-Votaciones sin tener que loguearte/registrarte.
-Nuevo rol que pueda crear votaciones y que no tengan control sobre todas las votaciones, únicamente las votaciones que le pertenecen (p.e un profesor quiere hacer una votación para saber quién será el delegado de la clase, este profesor no debería ser admin ya que no debería tener permiso para administrar las votaciones de la aplicación, únicamente las votaciones que le pertenecen).
+- Interfaz de votación vía Discord.
+- Visualización de resultados en Discord.
+- Páginas de usuarios (para poder comprobar y/o modificar tus datos).
+- Votaciones sin tener que loguearte/registrarte.
+- Nuevo rol que pueda crear votaciones y que no tengan control sobre todas las votaciones, únicamente las votaciones que le pertenecen (p.e un profesor quiere hacer una votación para saber quién será el delegado de la clase, este profesor no debería ser admin ya que no debería tener permiso para administrar las votaciones de la aplicación, únicamente las votaciones que le pertenecen).
 
 
 
