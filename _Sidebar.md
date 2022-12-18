@@ -1,2 +1,5 @@
 * [Documentos de gestión](https://github.com/decide-part-aracena/decide-part-aracena/wiki/Inicio)
 * [Diario del equipo](https://github.com/decide-part-aracena/decide-part-aracena/wiki/Diario-del-Equipo)
+* [decide aracena 1 Documento del proyecto](https://github.com/decide-part-aracena/decide-part-aracena/wiki/decide-aracena-1-Documento-del-proyecto)
+* [decide aracena 2 Documento del proyecto](https://github.com/decide-part-aracena/decide-part-aracena/wiki/decide-aracena-2-Documento-del-proyecto)
+* [decide aracena 3 Documento del proyecto](https://github.com/decide-part-aracena/decide-part-aracena/wiki/decide-aracena-3-Documento-del-proyecto)
