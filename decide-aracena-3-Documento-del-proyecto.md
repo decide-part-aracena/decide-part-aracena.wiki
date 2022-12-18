@@ -4,7 +4,7 @@
 # Decide-part-aracena 3
 
 * Grupo 3
-* Curso escolar: 2021/2022
+* Curso escolar: 2022/2023
 * Asignatura: Evolución y gestión de la configuración.
 
 ## Miembros del equipo:
