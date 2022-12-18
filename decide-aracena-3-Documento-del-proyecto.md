@@ -45,16 +45,13 @@ La tabla contiene la información de cada miembro del proyecto y el total de la 
 
 * Rubén Suárez David: A pesar de que ha realizado una tarea bastante absequible ha realizado la documentación de gestión de ramas y además se ha puesto a ayudar a los demás miembros del equipo decide part aracena 1,2 y 3 echando horas en reuniones individuales de cada uno o por subgrupo.
 
-* Luis ?
+* Luis Cerrato Sánchez: Ha implemenetado el frontend de votación con varias preguntas, con los tests correspondientes, así como la documentación referente a la gestión de equipos. Ha asistido a varias reuniones de trabajo, así como la reuniones de release.
 * Juanjo ?
 * Ernesto ?
 
-## Integración con otros equipos - Luis
-Equipos con los que se ha integrado y los motivos por lo que lo ha hecho y lugar en el que se ha dado la integración:
-
-[Nombre-del-equipo](https://github.com/nombredeusuariodegithub): breve descripción de la integración
-[Nombre-del-equipo](https://github.com/nombredeusuariodegithub): breve descripción de la integración
-[Nombre-del-equipo](https://github.com/nombredeusuariodegithub): breve descripción de la integración
+## Integración con otros equipos
+* [Decide-part-aracena-1](https://github.com/decide-part-aracena/decide-part-aracena): la integración ha consistido en desarrollar el frontend de la votación con varias preguntas, dicha creación ha sido creada por un Alejandro Carrasco Núñez, del grupo decide aracena 1, estableciendo una comuncación con dicho compañero para la resolución de dudas acerca del desarrollo de su funcionalidad. Esta implementación ha tenido lugar en el módulo de Voting.
+* [Decide-part-aracena-2](https://github.com/decide-part-aracena/decide-part-aracena): la integración ha consistido enla adapatación de la visualización de los resultados de la votación con varias preguntas por parte de Manuel Rodríguez Sánchez, de decide aracena 2. Esta implementación ha tenido lugar en el módulo de visualización.
 
 ## Resumen ejecutivo (800 palabras aproximadamente) - Marina
 Se sintetizará de un vistazo lo hecho en el trabajo y los datos fundamentales. Se usarán palabras para resumir el proyecto presentado. Contendrá, al menos la siguiente información:
