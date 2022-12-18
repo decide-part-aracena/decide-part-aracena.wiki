@@ -33,6 +33,8 @@ Gutiérrez Contreras, Ernesto| 40 | 34 | 266| 9| 4 | Exportación de censos
 Ramiro Fernández, Marina| 68 | 43 | 485 | 6 + 1 | 11 (#8, #70, #75, #82, #124, #127, #133, #139, #140, #146, #150)  | Importación de censo a partir de Excel
 TOTAL | 165 | 121| 1572| 35| 25| -
 
+![WhatsApp Image 2022-12-18 at 17 11 38](https://user-images.githubusercontent.com/80253875/208323165-09e61c07-38b6-4729-8f71-eecd3b5d0945.jpeg)
+
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma:
   * Horas: número de horas empleadas en el proyecto.
   * Commits: solo contar los commits hechos por miembros del equipo, no lo commits previos.
