@@ -72,7 +72,9 @@ Como mejora en la vista del crud de censo, se ha añadido un sistema de paginaci
 IMPORTACIÓN DE CENSO A PARTIR DE EXCEL <br>
 
 Mediante la implementación de esta funcionalidad y aportando una vista nueva para ello, es posible añadir nuevos datos de censo desde cualquier archivo excel que cumpla con ciertos requisitos impuestos (descritos en el resumen bajo los indicadores del proyecto). No solo añade pares de votación-votante si no que si el votante es un nuevo usuario lo registra.  <br>
+
 EXPORTACIÓN DE CENSO <br>
+
 Se ha implementado un desplegable que permite exportar los datos del censo en diferentes formatos. Dentro de la exportación, podemos encontrar diversos métodos para exportar a distintos archivos (pdf, csv, ods, html…). 
 
 ## Descripción del sistema (1.500 palabras aproximadamente)
