@@ -348,13 +348,46 @@ sudo apt install chromium-browser chromium-chromedriver
 
 ## Ejercicio de propuesta de cambio
 
-A nuestro parecer, el proyecto conlleva un número de horas que serían mejor organizadas si desde el comienzo de la asignatura se construyeran los distintos equipos así como la asignación de la temática o módulos.
-En cuanto a las propuestas de futuro que no han sido desarrolladas en el sistema que se entrega podemos enumerar lo siguiente:
-Importación de censo a partir de archivos de formatos distintos al xlsx con desplegable.
-Importación de censo y creación de nuevas votaciones a partir del archivo subido.
-Más opciones de filtrado y ordenación del censo.
-Interfaz responsive de la cabina de votación para que funcione en dispositivos móviles.
-Accesibilidad en la cabina de votación.
+En primer lugar, para poder efectuar un cambio en el sistema, es necesario crear una issue en el repositorio con las características de la misma. En este caso cogeremos de ejemplo una issue descrita en la documentación del repositorio de decide.
+https://github.com/EGCETSII/decide/blob/master/doc/issues.md
+La issue escogida es la siguiente: “Estudiar la usabilidad y definir una nueva interfaz usable, con componentes css.”. Las caracterísitcas de la issue serían las siguientes:
+Title: Nueva interfaz usable con componentes css
+Comment: Estudiar la usabilidad y definir una nueva interfaz usable, con componentes css.
+Assignees: luicersan
+Labels: enhancement, help wanted
+Projects: decide-part-aracena-backlog (To do)
+Tendremos en cuenta que el desarrollo de esta funcionalidad lo implementará el usuario luicersan, por lo que la rama del repositorio en la que se implementará en un primer momento será la del usuario, con nombre igual al del usuario, “luicersan”.
+Una vez creada la issue, hay que empezar a desarrollar esta, por lo que cambiaremos la issue de estado en el proyecto, decide-part-aracena-backlog, pasaría de la columna To do a in Progress.
+A continuación, abriremos el entorno de desarrollo en el que se desarrollará la issue, en este caso elegiremos Visual Studio Code. Abriremos la terminal (Ctrl + `) y clonaremos el repositorio:
+git clone[ https://github.com/decide-part-aracena/decide-part-aracena.git](https://github.com/decide-part-aracena/decide-part-aracena.git)
+Una vez clonado, accederemos a la carpeta del proyecto.
+cd decide-part-aracena
+Una vez en la carpeta del proyecto, cambiaremos a la rama en la que desarrollaremos la nueva funcionalidad.
+git checkout luicersan
+git pull
+En la rama luicersan, haremos los cambios necesarios para la implementación de la issue escogida. Una vez implementada la issue, habría que hacer un commit a la rama luicersan.
+Añadimos todos los cambios hechos al commit
+git add .
+Hacemos commit de los cambios, con el mensaje con la estructura indicada en la documentación del repositorio (siendo XX el número que identifica a la issue creada en github):
+git commit -m “feature #XX: nueva interfaz usable con componentes css“
+A continuación, implementaremos los tests correspondientes a la funcionalidad implementada. Antes de empezar a implementar los tests correspondientes, debemos cambiar el estado de la issue de la columna In Progress a la columna Testing. Cabe mencionar que la funcionalidad a implementar consiste en definir una nueva interfaz, por lo que los tests serían probando las nuevas vistas implementadas. Una vez implementados los tests, hacemos otro commit con su mensaje correspondiente a los tests:
+git commit -m “test #XX: tests de nueva interfaz usable con componentes css“
+Por último, un git push para subir los cambios realizados a la rama del repositorio remoto:
+git push
+Una vez están todos los cambios realizados en la ramam del repositorio remoto, habría que crear una pull request desde la rama donde se ha desarrollado la funcionalidad, luicersan en este caso, a la rama develop, que es la especificada en nuestro proyecto para nuevas funcionalidades probadas. Los datos de la pull request serían los siguientes:
+Title: Nueva interfaz usable con componentes css
+Reviewers: juaalvcam, rubsuadav
+Asignees: luicersan
+Antes de efectuarse la revisión por parte de los compañeros, la pull request deberá de pasar por dos “checks” que hemos impuesto.
+El primero es un flujo de Github actions, que realiza una serie de acciones. Si todas ellas se ejecutan con éxito, la pull request quedará marcada con el primer check verde. De lo contrario se marcará con una cruz roja, que habŕa que corregir antes de que la tarea sea revisada por los compañeros.
+En segundo lugar, los cambios realizados pasarán por la plataforma Codacy, que detectará malos olores en el código realizado. Si se detecta alguno de estos malos olores, se marcará con una cruz roja. Una vez corregidos estos malos olores, se realizará otro commit de la siguiente forma:
+git add .
+git commit -m “refactor #XX: eliminados malos olores nueva interfaz”
+git push
+Una vez el código de la pull request tenga los dos checks verdes, pasará a ser revisado por las personas asignadas como revisoras de la misma. En primer lugar, se cambia la issue en el backlog a la columna Review. Estos revisores podrán hacer comentarios sobre la funcionalidad, denegándola hasta que se realicen estos cambios o, si ven todo correcto, aceptándola.
+Una vez aceptada esta pull request, el código de la nueva funcionalidad será estable y se encontrará en funcionamiento en develop, por lo que habría que cambiar de nuevo la issue en el backlog a la columna de Done.
+En la pestaña de Issues del repositorio en habría que acceder a la issue para cerrarla, pulsando el botón “Close issue” al final de la página.
+Una vez el cambio está en develop, y está integrado con las demás funcionalidades en develop, se crearía una nueva Pull Request desde develop hacia la rama master, siguiendo el mismo procedimiento descrito anteriormente.
 
 ## Conclusiones y trabajo futuro
 
