@@ -50,8 +50,22 @@ La tabla contiene la información de cada miembro del proyecto y el total de la 
 * Ernesto ?
 
 ## Integración con otros equipos
-## Resumen ejecutivo (800 palabras aproximadamente) - Marina
+## Resumen ejecutivo (800 palabras aproximadamente)
 Se sintetizará de un vistazo lo hecho en el trabajo y los datos fundamentales. Se usarán palabras para resumir el proyecto presentado. Contendrá, al menos la siguiente información:
+
+A continuación, describiremos con mayor detalle el proceso de desarrollo de las distintas funcionalidades, el sistema que conforman y el entorno donde hemos trabajado. Además, añadiremos un ejercicio de propuesta de cambio.
+Partimos de que cada integrante ha realizado un incremento diferente para el Decide original del que hicimos fork. Nuestro equipo (decide-part-aracena-3) se ha centrado en el módulo de censo, creando 5 tareas individuales:
+FRONTEND DE CABINA DE VOTACIÓN CON VARIAS PREGUNTAS
+Se ha implementado el frontend de la cabina de votación para votaciones con varias preguntas. Al acceder a la cabina de votación, primero se inicia sesión con el usuario a votar, y después  se pueden escoger diferentes opciones para las preguntas previamente creadas.
+FRONTEND DE ADMINISTRACIÓN DE CENSO (CRUD)
+Se ha implementado un CRUD de los datos de censo. La funcionalidad se centra en la creación de censo, su listado y la eliminación o actualización del par votación-votante. En la vista se muestran los datos mediante una tabla cuya cabecera es una tabla que pone voter_id y voting_id
+El tratamiento que podemos tener con esos datos se mejora con la siguiente funcionalidad:
+PAGINACIÓN Y FILTRADOS 
+Como mejora en la vista del crud de censo, se ha añadido un sistema de paginación para no sobrecargar la tabla con todos los pares registrados. Por otro lado, se ha implementado como funcionalidad una ordenación ascendente para voting o voter. Además, consta de un buscador que permite filtrar por id, tanto de la votación como del votante. 
+IMPORTACIÓN DE CENSO A PARTIR DE EXCEL
+Mediante la implementación de esta funcionalidad y aportando una vista nueva para ello, es posible añadir nuevos datos de censo desde cualquier archivo excel que cumpla con ciertos requisitos impuestos (descritos en el resumen bajo los indicadores del proyecto). No solo añade pares de votación-votante si no que si el votante es un nuevo usuario lo registra.  
+EXPORTACIÓN DE CENSO 
+Se ha implementado un desplegable que permite exportar los datos del censo en diferentes formatos. Dentro de la exportación, podemos encontrar diversos métodos para exportar a distintos archivos (pdf, csv, ods, html…). 
 
 ## Descripción del sistema (1.500 palabras aproximadamente)
 
@@ -249,7 +263,7 @@ Debe explicar cuál es el entorno de desarrollo que ha usado, cuáles son las ve
 ## Ejercicio de propuesta de cambio
 Se presentará un ejercicio con una propuesta concreta de cambio en la que a partir de un cambio que se requiera, se expliquen paso por paso (incluyendo comandos y uso de herramientas) lo que hay que hacer para realizar dicho cambio. Debe ser un ejercicio ilustrativo de todo el proceso de evolución y gestión de la configuración del proyecto.
 
-## Conclusiones y trabajo futuro - Marina
+## Conclusiones y trabajo futuro
 Se enunciarán algunas conclusiones y se presentará un apartado sobre las mejoras que se proponen para el futuro (curso siguiente) y que no han sido desarrolladas en el sistema que se entrega
 
 </body>
