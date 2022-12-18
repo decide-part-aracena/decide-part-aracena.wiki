@@ -53,3 +53,4 @@ Equipos con los que se ha integrado y los motivos por lo que lo ha hecho y lugar
 * [Decide-part-aracena-3](https://github.com/decide-part-aracena/decide-part-aracena): Apartados de la pagina de inicio, nuevo tipo de votacion con definicion y administracion de varias preguntas en la misma votación.
 
 
+![image](https://user-images.githubusercontent.com/80246352/208313654-a506a616-d92a-43b1-8caf-e439236b7eff.png)
