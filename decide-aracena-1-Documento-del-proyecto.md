@@ -47,10 +47,8 @@ Total loc: 6617
 | José María Delgado Sánchez |    28 |      7 |      2 | 0.4/ 1.5/ 1.0   |
 ```
 
-La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma:
-  * Horas: número de horas empleadas en el proyecto
-  * Commits: solo contar los commits hechos por miembros del equipo, no lo commits previos
-  * LoC (líneas de código): solo contar las líneas producidas por el equipo y no las que ya existían o las que se producen al incluir código de terceros
-  * Test: solo contar los test realizados por el equipo nuevos
-  * Issues: solo contar las issues gestionadas dentro del proyecto y que hayan sido gestionadas por el equipo
-  * Incremento: principal incremento funcional del que se ha hecho cargo el miembro del proyecto
+### Integración con otros equipos
+Equipos con los que se ha integrado y los motivos por lo que lo ha hecho y lugar en el que se ha dado la integración:
+* [Decide-part-aracena-2](https://github.com/decide-part-aracena/decide-part-aracena): Apartados de la pagina de inicio, panel de administradores
+* [Decide-part-aracena-3](https://github.com/decide-part-aracena/decide-part-aracena): Apartados de la pagina de inicio, nuevo tipo de votacion con definicion y administracion de varias preguntas en la misma votación.
+
