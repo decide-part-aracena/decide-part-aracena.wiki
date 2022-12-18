@@ -3,7 +3,7 @@
 Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- |
 García Bohórquez, José Ignacio | 66 | 24 | 462 | 6 | 3 | Visualización de resultados en gráficas
-Qazza Cevallos, Aisha Doris | 68 | 36 | 405 | 10 | 10 | Frontend de questions (múltiples respuestas) y auth: crear, listar y borrar.
+Qazza Cevallos, Aisha Doris (https://github.com/aisqazcev)| 68 | 36 | 405 | 10 | 10 | Frontend de questions (múltiples respuestas) y auth: crear, listar y borrar.
 Salgado Bravo, Laura | 69 | 41 | 483 | 13 | 8 | Frontend de voting: se pueden crear, iniciar, parar, recontar, editar, eliminar.
 Sánchez Rodríguez, Manuel | 69 | 37 | 352 | 6 | 12 | Visualización de resultados para votaciones multipregunta, Visualización de datos relevantes en tiempo real y Frontend de questions (detalles de pregunta) 
 Sánchez Rodríguez, Oliva | 68 | 32 | 306 | 7 | 8 | Integración funcionalidad pregunta Si/No en frontend de Question y ordenación de votaciones por parámetros.
