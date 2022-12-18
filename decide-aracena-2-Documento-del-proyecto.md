@@ -194,7 +194,7 @@ A continuación, abrimos un terminal y procedemos a la instalación de los requi
 Para el correcto funcionamiento del proyecto necesitamos configurar el archivo local_setting.exmple.py existente por uno llamado local_setting.py. En el cual la información que debemos de modificar será:
 *ALLOWED_HOSTS = ["*"]*
 
-# Modules in use, commented modules that you won't use
+Modules in use, commented modules that you won't use
 MODULES = [ 'authentication', 'base', 'booth', 'census', 'mixnet', 'postproc', 'store', 'visualizer','voting’,]
 
 BASEURL = 'http://localhost:8000'
@@ -222,7 +222,7 @@ DATABASES = {
     }
 }
 
-# number of bits for the key, all auths should use the same number of bits
+number of bits for the key, all auths should use the same number of bits
 KEYBITS = 256
 
 Una vez configurado necesitamos entrar en la carpeta del proyecto decide y vamos a realizar una primera migración para preparar la base de datos.
@@ -234,7 +234,7 @@ Para poder llevar a cabo pruebas de nuestro incremento hemos configurado el proy
 
 Vamos a instalar el selenium junto con los paquetes de chromium para realizar las pruebas de vistas y por último locust para realizar pruebas de estrés. También hemos añadido el paquete de coverage para comprobar la cobertura del proyecto. 
 
-# Dependencias para las pruebas de vistas
+* Dependencias para las pruebas de vistas
 *su*
 *do apt install chromium-browser chromium-chromedriver*
 *pip install selenium*
@@ -328,3 +328,4 @@ Derivado de esto, el grupo ha recogido una serie de lecciones aprendidas:
 
 En la pregunta de propuestas para los proyectos futuros, al grupo se le ha ocurrido lo siguiente:
 * Reutilización de censos entre votaciones: sería muy útil poder incorporar en votaciones futuras censos ya rellenados. Ahorraría mucho tiempo.
+* Limitar la creación de censo a una votación que no esté empezada.
