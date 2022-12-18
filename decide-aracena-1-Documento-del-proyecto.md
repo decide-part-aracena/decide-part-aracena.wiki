@@ -52,23 +52,4 @@ Equipos con los que se ha integrado y los motivos por lo que lo ha hecho y lugar
 * [Decide-part-aracena-2](https://github.com/decide-part-aracena/decide-part-aracena): Apartados de la pagina de inicio, panel de administradores
 * [Decide-part-aracena-3](https://github.com/decide-part-aracena/decide-part-aracena): Apartados de la pagina de inicio, nuevo tipo de votacion con definicion y administracion de varias preguntas en la misma votación.
 
-## Resumen ejecutivo
-El trabajo se ha fundamentado en realizar modificaciones a la aplicación Decide, esta aplicación consiste en un sistema de voto electrónico educativo que implementa un sistema básico de votación electrónica con voto secreto y criptográficamente seguro punto a punto. Su arquitectura es una formada por módulos independientes que permiten no tener que depender de un lenguaje y facilitar el desarrollo de las tareas. 
-Gracias a su arquitectura modular y extensible nos ha permitido realizar una serie de modificaciones que han implicado añadir contenido y modificar tres módulos ya existentes, el de Autenticación, el de Votación y el de Base, además de añadir uno nuevo llamado User. 
-Nuestro desarrollo se ha realizado en el sistema operativo Linux, algunos lo han realizado en Linux nativo y otros lo han realizado en una máquina virtual. El entorno de desarrollo utilizado por todo el equipo ha sido Visual Studio Code.
-Hemos utilizado durante todo el desarrollo la plataforma Github para realizar la gestión de código, la gestión de cambios e incidencias, la automatización de la integración y la automatización de la entrega y el despliegue. 
-Hemos sido quince participantes en el proyecto, con tres equipos en total formado por cinco personas cada uno. Los tres equipos han trabajado juntas en el mismo repositorio, haciendo uso de una rama de master en la que se realizaban las releases, una rama develop en la que se iban integrando los distintos participantes del proyecto, y una rama individual para cada uno de los que han trabajado en el proyecto. 
-Los cambios realizados por nuestro equipo específicamente han consistido en añadir funcionalidades para los módulos modificados comentados previamente. Específicamente se ha realizado el registro de usuario, el inicio de sesión de usuarios de diferentes maneras, entre las que se encuentran el inicio de sesion clásico, el inicio de sesión mediante redes sociales, siendo posible utilizar las cuentas de Facebook, Gmail y Discord,  y el inicio de sesión por email; también hemos realizado el cierre de sesión, un Frontend de administración de usuarios permitiendo realizar acciones de creación, borrado y edición; y modificaciones en las votaciones ya existentes, introduciendo votaciones de tipo Sí y No, poder aplicar la Ley D’Hont para el recuento y poder realizar múltiples preguntas por votación.  Sumado a estos cambios se han añadido los test correspondientes a estas funcionalidades para garantizar el fácil desarrollo a futuro.
 
-
-## Conclusiones y trabajo futuro 
-Este proyecto ha sido el primer paso a nuestro futuro laboral, proyectos con más de 5 personas (en este caso 15), en el que hay que integrarse y trabajar sobre el mismo código  para producir un producto y ser entregado en una fecha con varios seguimientos. Hemos aprendido a mantener un orden, la importancia de dejar claro las plantillas tanto de commits, como de incidencias, así como establecer una gestión de ramas y una gestión de versiones. 
-
-Como todos los proyectos hemos tenido nuestros problemas, personas que seguían las plantillas y se mantenían actualizados con la información de GitHub y personas que quizás estaban más descolgados y se han tenido que integrar en un menor tiempo al esperado. A pesar de esto hemos mantenido una comunicación constante que nos ha ayudado a solucionar todos los problemas. 
-
-Como propuestas sobre mejoras para el año que viene nos gustaría añadir: 
-- Interfaz de votación via Discord.
-- Visualización de resultados en Discord.
-- Páginas de usuarios (para poder comprobar y/o modificar tus datos).
-- Votaciones sin tener que loguearte/registrarte.
-- Nuevo rol que pueda crear votaciones y que no tengan control sobre todas las votaciones, únicamente las votaciones que le pertenecen (p.e un profesor quiere hacer una votación para saber quién será el delegado de la clase, este profesor no debería ser admin ya que no debería tener permiso para administrar las votaciones de la aplicación, únicamente las votaciones que le pertenecen).
