@@ -9,11 +9,11 @@ La implicación fué calculada con una votación en secreto de todos los miembro
 
 | Miembro | Implicación |
 | ------------- | ------------- |
-| [Carrasco Nuñez, Alejandro](https://github.com/alecarnun) | [8] |
-| [Delgado Sánchez, José María](https://github.com/Josdelsan) | [10] |
-| [López Durán, Noelia](https://github.com/lNoelia) | [9.4] |
-| [Molina Arregui, Rosa María](https://github.com/rosmolarr) | [9.4] |
-| [Nadal García, nombre](https://github.com/Rick3600) | [9.4] |
+| [Carrasco Nuñez, Alejandro](https://github.com/alecarnun) | 8 |
+| [Delgado Sánchez, José María](https://github.com/Josdelsan) | 10 |
+| [López Durán, Noelia](https://github.com/lNoelia) | 9.4 |
+| [Molina Arregui, Rosa María](https://github.com/rosmolarr) | 9.4 |
+| [Nadal García, nombre](https://github.com/Rick3600) | 9.4 |
 
 ## Enlaces de interés:
 * https://github.com/decide-part-aracena/decide-part-aracena
