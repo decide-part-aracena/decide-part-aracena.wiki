@@ -29,10 +29,7 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 [López Durán, Noelia](https://github.com/lNoelia) | – | 34|938| 7 + 3 tests escritos| 5 | Inicio de sesión por redes sociales (Facebook, Gmail y Discord)
 [Molina Arregui, Rosa María](https://github.com/rosmolarr) | – | 18| 415| 6| 4 | Frontend de administración de usuarios (CRUD)
 [Nadal García, Ricardo](https://github.com/Rick3600) | – | 17| 539| 7| 5 | Login, logout y registro de usuario
-**TOTAL** | tHH  | 3036| tYY | tZZ | tII | -
-
-
-
+**TOTAL** | - |129 | 3036| 38 + 5 tests escritos| 31 | -
 
 
 ```bash
