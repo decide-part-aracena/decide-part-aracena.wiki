@@ -75,12 +75,11 @@ A pesar de que ha realizado una tarea bastante absequible ha realizado la docume
 
 Equipos con los que se ha integrado y los motivos por lo que lo ha hecho y lugar en el que se ha dado la integración:
 
-[Decide-part-aracena-1](https://github.com/decide-part-aracena/decide-part-aracena): : la integración ha consistido en desarrollar el frontend de la votación con varias preguntas, dicha creación ha sido creada por un Alejandro Carrasco Núñez, del grupo decide aracena 1, estableciendo una comuncación con dicho compañero para la resolución de dudas acerca del desarrollo de su funcionalidad. Esta implementación ha tenido lugar en el módulo de Voting.
+[Decide-part-aracena-1](https://github.com/decide-part-aracena/decide-part-aracena): la integración ha consistido en desarrollar el frontend de la votación con varias preguntas, dicha creación ha sido creada por un Alejandro Carrasco Núñez, del grupo decide aracena 1, estableciendo una comuncación con dicho compañero para la resolución de dudas acerca del desarrollo de su funcionalidad. Esta implementación ha tenido lugar en el módulo de Voting.
 
 [Decide-part-aracena-2](https://github.com/decide-part-aracena/decide-part-aracena): la integración ha consistido enla adapatación de la visualización de los resultados de la votación con varias preguntas por parte de Manuel Rodríguez Sánchez, de decide aracena 2. Esta implementación ha tenido lugar en el módulo de visualización.
 
 ## Resumen ejecutivo
-Se sintetizará de un vistazo lo hecho en el trabajo y los datos fundamentales. Se usarán palabras para resumir el proyecto presentado. Contendrá, al menos la siguiente información:
 
 A continuación, describiremos con mayor detalle el proceso de desarrollo de las distintas funcionalidades, el sistema que conforman y el entorno donde hemos trabajado. Además, añadiremos un ejercicio de propuesta de cambio.
 Partimos de que cada integrante ha realizado un incremento diferente para el Decide original del que hicimos fork. Nuestro equipo (decide-part-aracena-3) se ha centrado en el módulo de censo, creando 5 tareas individuales: <br>
