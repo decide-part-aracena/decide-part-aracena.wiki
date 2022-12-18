@@ -17,7 +17,7 @@ La implicación fué calculada con una votación en secreto de todos los miembro
 
 ## Enlaces de interés:
 * https://github.com/decide-part-aracena/decide-part-aracena
-* http://decide.ddns.net/
+* http://decide.ddns.net/ (algunas funcionalidades pueden no funcionar correctamente debido a que se encuentra desplegado en una red domestica y hay limitaciones de infraestructura cuya solución se va del ámbito de la asignatura)
 
 ## Indicadores del proyecto
 
