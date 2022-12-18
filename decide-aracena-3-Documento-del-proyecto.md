@@ -107,29 +107,29 @@ Esta herramienta tenía la función de darnos una medición de las métricas de 
 
 Github Actions: Mediante esta herramienta hemos asegurado el correcto funcionamiento del código elaborando para ello 2 workflows (flujos de trabajo).
 <p>El primer workflow llamado django.yml consistía en que cada vez que se hacía una pull request a la rama develop, una pull request a la rama máster o se hacía un push a nuestras ramas de trabajo locales creadas con nuestros uvus para la realización de nuestras features asignadas como issues en el project board etiquetadas con las etiquetas mencionadas anteriormente en la sesión de github, se ejecutaba un análisis del código verificando el correcto funcionamiento de los tests implementados, la instalación de los requerimientos establecidos en el documento de requirements.txt ubicado en la raíz del repositorio, la cobertura del codacy ofrecida una vez ejecutados todos los tests del proyecto, , creando la base de datos de postgres vacía usando la imagen de postgres cuya versión es la 10.8 agregando los puertos y las variables de acceso a dicha base de datos; las cuáles son: <br>
-                                  -	POSTGRES_USER <br>
-                                  -	POSTGRES_PASSWORD <br>
-                                  -	POSTGRES_DB <br>
+                                      - POSTGRES_USER <br>
+                                      -	POSTGRES_PASSWORD <br>
+                                      -	POSTGRES_DB <br>
 cuyos valores son decide, decide, decide en ambos casos. Finalmente se aplican las migraciones a la base de datos de postgres creada anteriormente con las credenciales mencionadas en el párrafo anterior.</p>
 <p>El segundo workflow llamado vpsdeploy.yml estaba creado en la rama develop y en la rama máster y consistía en que cuando se hiciera un push a una de esas 2 ramas indicadas anteriormente se desplegaba a docker una versión actualizada de la imagen de decide de manera automática para evitar tener que crearla x veces cada vez que implementábamos una nueva funcionalidad. A continuación, procederemos a detallar un poco el funcionamiento de este workflow:
- Dicho workflow se dispara cuando se ejecuta un trabajo (job); dicho job se llama Continuous Deployment VPS y contiene estos pasos que debe de realizar (steps):
-           -	les asigna un nombre a los pasos (SSH)
-           -	crea un host cuyo valor se ubica en la variable de entorno llamada secrets.VPS_SSH_HOST
-           -	crea un nombre de usuario cuyo valor se ubica en la variable de entorno llamada secrets.VPS_SSH_USER
-           -	crea una clave cuyo valor se ubica en la variable de entorno llamada secrets.VPS_SSH_KEY
-           -	crea un puerto cuyo valor se ubica en la variable de entorno llamada secrets.VPS_SSH_PORT
-           -	finalmente ejecuta un script cuyos pasos del script son:
-                    -	borra el directorio de trabajo si no está creado llamado decide-part-aracena/
-                    -	se clona el repo del proyecto ubicado en el github cuya URL de clonación es https://github.com/decide-part-aracena/decide-part-aracena.git
-                    -	cambia al directorio que inicialmente borramos en el paso 1
+ Dicho workflow se dispara cuando se ejecuta un trabajo (job); dicho job se llama Continuous Deployment VPS y contiene estos pasos que debe de realizar (steps): <br>
+           -	les asigna un nombre a los pasos (SSH) <br>
+           -	crea un host cuyo valor se ubica en la variable de entorno llamada secrets.VPS_SSH_HOST <br>
+           -	crea un nombre de usuario cuyo valor se ubica en la variable de entorno llamada secrets.VPS_SSH_USER <br>
+           -	crea una clave cuyo valor se ubica en la variable de entorno llamada secrets.VPS_SSH_KEY <br>
+           -	crea un puerto cuyo valor se ubica en la variable de entorno llamada secrets.VPS_SSH_PORT <br>
+           -	finalmente ejecuta un script cuyos pasos del script son: <br>
+                    -	borra el directorio de trabajo si no está creado llamado decide-part-aracena/ <br>
+                    -	se clona el repo del proyecto ubicado en el github cuya URL de clonación es https://github.com/decide-part-aracena/decide-part-aracena.git <br>
+                    -	cambia al directorio que inicialmente borramos en el paso 1. <br>
                     -	cambia a la rama develop del proyecto clonado recientemente en el paso 2.
-	            -   guarda las configuraciones de los 3 archivos de Docker en el directorio creado anteriormente; dichas configuraciones son:
-                         -	docker_settings.py
-                         -	secrets_settings.py
-                         -	.env .env
+	            -   guarda las configuraciones de los 3 archivos de Docker en el directorio creado anteriormente; dichas configuraciones son: <br>
+                         -	docker_settings.py <br>
+                         -	secrets_settings.py <br>
+                         -	.env .env <br>
 
-                    -	Apaga el contenedor de Docker si está inicializado
-                    -	Activar el contenedor de Docker construyendo previamente la imagen Docker del decide creada a partir de la clonación del repositorio de Github descrito en el paso 2.
+                    -	Apaga el contenedor de Docker si está inicializado <br>
+                    -	Activar el contenedor de Docker construyendo previamente la imagen Docker del decide creada a partir de la clonación del repositorio de Github descrito en el paso 2. <br>
                     -	Imprime por consola los logs de la aplicación pudiéndose ver las peticiones HTTP de tipo GET y POST que se hacen a la aplicación.</p>
 
 ## Entorno de desarrollo (800 palabras aproximadamente)
