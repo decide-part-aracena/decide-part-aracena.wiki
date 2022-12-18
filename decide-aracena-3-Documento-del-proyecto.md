@@ -54,7 +54,118 @@ La tabla contiene la información de cada miembro del proyecto y el total de la 
 Se sintetizará de un vistazo lo hecho en el trabajo y los datos fundamentales. Se usarán palabras para resumir el proyecto presentado. Contendrá, al menos la siguiente información:
 
 ## Descripción del sistema (1.500 palabras aproximadamente)
-Se explicará el sistema desarrollado desde un punto de vista funcional y arquitectónico. Se hará una descripción tanto funcional como técnica de sus componentes y su relación con el resto de subsistemas. Habrá una sección que enumere explícitamente cuáles son los cambios que se han desarrollado para el proyecto.
+
+Para la ejecución de este proyecto al ser un sistema donde se requiere el uso de interfaces de usuario, hemos seguido el patrón arquitectónico MVC. Dicho patrón es utilizado para separar el código por sus distintas responsabilidades, manteniendo distintas capas que se encargan de hacer una tarea muy concreta, lo que ofrece beneficios diversos. 
+La principal virtud de este es la separación del código en tres capas diferentes, Modelo Vistas y Controladores (MVC). Esto define una mejor estructura del programa e influye positivamente en la calidad, reusabilidad y mantenimiento del código.
+Modelos -> Es la capa donde se trabaja con los datos, por tanto, contendrá mecanismos para acceder a la información y también para actualizar su estado. Los datos los hemos alojado en la base de datos Postgres.
+Vistas -> Contienen el código de nuestra aplicación que va a producir la visualización de las interfaces de usuario, o sea, el código que nos permitirá renderizar los estados de nuestra aplicación en HTML. En las vistas nada más tenemos los códigos HTML y JSON que nos permite mostrar la salida. Las vistas requerirán los datos a los modelos y con ellas se generará la salida.
+Controladores -> Es la capa que sirve de enlace entre las vistas y los modelos, respondiendo a los mecanismos que puedan requerirse para implementar las necesidades de nuestra aplicación. En nuestro proyecto los controladores serían los ficheros views,py.
+Por este motivo el patrón utilizado se refina un poco y lo componen las siglas MTV.
+El flujo de trabajo sería:
+1.       El usuario realiza una solicitud a nuestro sitio web.
+2.       El controlador se comunica tanto con modelos como con vistas.
+3.       En ocasiones las vistas pueden solicitar más información a los modelos.
+4.       Las vistas envían al usuario la salida.
+
+
+
+
+
+
+
+Como framework que utiliza este patrón arquitectónico en el que nos hemos basado, hemos usado django.
+Django es un framework web de alto nivel, escrito en Python, que permite el desarrollo rápido de sitios web seguros y mantenibles. Es gratis y de código abierto.
+Antes de instalar Django, instalaremos una herramienta extremadamente útil que ayudará a mantener tu entorno de desarrollo ordenado en tu pc, dicha herramienta son los entornos virtuales.
+Creamos un entorno virtual que aísla la configuración de Python/Django para cada proyecto.
+Deberemos conocer el directorio donde vamos a crear el entorno virtual, una vez ahí haremos este comando, para crearlo:
+$ python3 -m venv myvenv
+El comando anterior creará un directorio llamado myvenv que contiene nuestro entorno virtual. Una vez que lo tengamos  debemos activarlo e instalar los requerimientos de nuestro proyecto con el comando:
+(myvenv) ~$ pip install -r requirements.txt
+ Los requerimientos son:
+Django==2.0
+pycryptodome==3.6.6
+djangorestframework==3.7.7
+django-cors-headers==2.1.0
+requests==2.18.4
+django-filter==1.1.0
+psycopg2==2.8.4
+django-rest-swagger==2.2.0
+coverage==4.5.2
+django-nose==1.4.6
+jsonnet==0.12.1
+pandas==1.5.1
+django-import-export
+selenium
+django-allauth
+WeasyPrint
+
+A parte tendremos que hacer las migraciones pertinentes con los comandos
+(myvenv) ~$ python manage.py makemigrations
+(myvenv) ~$ python manage.py migrate
+Una vez hecho esto también nos haría falta en PostgreSQL crear usuario y base de datos, que lo haríamos con los siguientes comandos.
+(myvenv) ~$ sudo su - postgres
+ ~$ psql -c “create user decide with password ‘decide’”
+ ~$ psql -c “create database decide owner decide”.
+Las principales virtudes de Django son:
+Un mapeador objeto-relacional.
+Aplicaciones "enchufables" que pueden instalarse en cualquier página gestionada con Django.
+Una API de base de datos robusta.
+Un sistema incorporado de "vistas genéricas" que ahorra tener que escribir la lógica de ciertas tareas comunes.
+Un sistema extensible de plantillas basado en etiquetas, con herencia de plantillas.
+Un despachador de URLs basado en expresiones regulares.
+Un sistema "middleware" para desarrollar características adicionales; por ejemplo, la distribución principal de Django incluye componentes middleware que proporcionan cacheo, compresión de la salida, normalización de URLs, protección CSRF y soporte de sesiones.
+Soporte de internacionalización, incluyendo traducciones incorporadas de la interfaz de administración.
+Documentación incorporada accesible a través de la aplicación administrativa (incluyendo documentación generada automáticamente de los modelos y las bibliotecas de plantillas añadidas por las aplicaciones).
+Como hemos dicho antes Django implementa el patrón MVC, pero hay quien prefiere adherirse al MTV: modelo, template, vista.
+Primero, debemos aclarar que al momento de diseñar Django, no se buscó apegarse a nada en particular, sino desarrollar una herramienta que funcione lo mejor posible.
+Si bien es cierto que se asemeja mucho a la implementación del patrón MVC, para Django la Vista describe “qué” datos serán presentados y no “cómo” se verán los mismos. Aquí es donde entran en juego los templates, que describen “cómo los datos son presentados”.
+Se dice que el “controller” de un MVC clásico está representado por el propio framework. Es decir, el sistema envía una petición a la vista correspondiente, de acuerdo a la configuración de URL de Django (archivo de configuración).
+ 
+Nuestro proyecto está estructurado con una carpeta “Decide” que contiene la aplicación en sí. En ella se alojan los diferentes módulos de la aplicación los cuales son:
+authenticacion
+base
+booth
+census
+decide
+gateway
+graphic
+mixnet
+postproc
+images
+store
+test-scripts
+users
+visualizer
+voting
+Otros archivos .py como lo son ejemplos de settings y el manage
+Los subgrupos se han repartido los tres módulos principales de forma que nosotros nos hemos encargado del de census, este como el resto sigue la misma estructuración:
+Una carpeta templates con los html de las vistas.
+Models.py donde se crea el modelo
+Forms.py para crear el formulario del modelo
+Tests.py aloja todos las pruebas unitarias realizadas
+Test_selenium.py contiene las pruebas de vistas usando Selenium
+Urls.py que contiene los enlaces referenciado
+Views.py donde se definen los lads funciones a utilizar
+
+
+De forma base Decide es un software de voto electrónico secreto y seguro. Siendo software libre, su repositorio público en github nos permite hacer fork sobre él y realizar una serie de incrementos con motivo de pasar la asignatura fomentar el mismo crecimiento de este tipo de filosofía software.  
+En cuanto al apartado funcional, hemos mejorado el Decide base con los incrementos que se detallan a continuación:
+
+Importación de censos a partir de Excel:
+Esta funcionalidad nos permite poder  importar los censos mediante archivos .xlsx (formato típico de excel). Utiliza un sistema de filtrado donde hemos tenido que utilizar la librería pandas para tratar los datos convirtiéndolos en dataframes
+
+Fronted de cabina de votación con varias preguntas:
+
+Fronted de la administración de censo:
+
+Esta funcionalidad nos permite poder listar todos censos creados en la base de datos que tenemos en local, mostrar detalles de cada censo que tenemos en el listado anterior, actualizar los censos al darle al ver los detalles para cambiar los parámetros que consideremos oportunos, crear censos para que en listado se vayan agregando de manera concurrente y borrar censos cuando queremos que ya uno no aparezca en el listado anterior.
+
+Paginación y filtrados:
+La vista CRUD del censo tiene ahora un sistema de paginación donde muestra en grupos de cinco, dicha paginación crece dinámicamente. Además el sistema de búsqueda muestra en el momento los censos que contienen el número que se teclee. Finalmente también podemos acceder a una lista ordenada ascendentemente de los votantes o las votaciones.
+
+Exportación de censo:
+
+Esta funcionalidad nos permite poder exportar el listado de censos que tenemos en base de datos a los siguientes formatos csv, xls, yaml, json. Para el formato de json y pdf se abre una nueva ventana en el navegador de manera que en cada una aparecen los datos acorde a los formatos especificados, para los otros 2 se descarga un documento de manera que contiene los datos del listado de censos.
 
 ## Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
 
