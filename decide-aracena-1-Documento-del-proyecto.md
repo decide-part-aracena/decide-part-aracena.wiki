@@ -284,7 +284,7 @@ Para probar la ejecución de test:
 ## Ejercicio de propuesta de cambio
 Una vez decidido que el incremento a desarrollar es inicio de sesión con redes sociales, creamos la issue correspondiente, poniendo las el titulo, comentario, etiquetas, el milestone en el que se pretende realizar y el estado en progreso.
 
-A continuación, abrimos nuestro entorno de desarrollo y comenzamos a buscar una solución a nuestra Issue. Para empezar, vamos a crear un archivo “secret_settings.py” y lo vamos a añadir a .gitignore. En este archivo vamos a añadir varias variables que van a contener los client_ID y los secrets de nuestras API con las cuales vamos a iniciar sesión. 
+A continuación, cambiamos el estado de nuestra incidencia a "In progress", abrimos nuestro entorno de desarrollo y comenzamos a buscar una solución a nuestra Issue. Para empezar, vamos a crear un archivo “secret_settings.py” y lo vamos a añadir a .gitignore. En este archivo vamos a añadir varias variables que van a contener los client_ID y los secrets de nuestras API con las cuales vamos a iniciar sesión. 
 
 ![image](https://user-images.githubusercontent.com/80246352/208316945-58701099-dc8f-4154-97e2-63fd511cfff1.png)
 
@@ -330,7 +330,7 @@ A continuación, añadiremos con git add * todos los cambios y haremos un commit
 
 Además comentaríamos cómo hacer uso de la funcionalidad. “Para acceder a estos cambios se debe ir a la página de inicio de sesión y elegir uno de los 3 proveedores, acceder al formulario y pulsar “Continuar” . Después iniciaremos sesión y permitiremos a la página haceros redirect y volveremos a la página de decide habiendo iniciado sesión.”
 
-Seleccionaremos a una persona de nuestro equipo para que revise esta pull request y cuando obtengamos el visto bueno de esta revisión y se pasen todos los checks de GitHub Actions podremos aceptar la pull request. Si esta pull request se acepta, se puede cerrar la incidencia y dar por terminada.
+Seleccionaremos a una persona de nuestro equipo para que revise esta pull request y cambiaremos el estado de la incidencia a "Review". Cuando obtengamos el visto bueno de esta revisión y se pasen todos los checks de GitHub Actions podremos aceptar la pull request. Si esta pull request se acepta, se puede cambiar el estado de la incidencia a "Done", cerraremos la incidencia y la daremos por terminada.
 
 
 ## Conclusiones y trabajo futuro
