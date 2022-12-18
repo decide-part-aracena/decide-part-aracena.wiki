@@ -325,7 +325,7 @@ Decimos esto no únicamente por el proyecto, también porque todos los integrant
 Derivado de esto, el grupo ha recogido una serie de lecciones aprendidas:
 * Hemos aprendido la importancia que tiene la integración continua en un proyecto software (principalmente en desarrollos largos). Es clave para que el trabajo avance a buen ritmo. Los mayores problemas que hemos encontrado han sido provocados por issues de otros grupos, sin embargo, estos errores podrían haber sido mucho más críticos sin las anteriormente mencionadas reuniones y comunicaciones.
 * La importancia de la limpieza del código, gracias a los análisis que nos ha ido generando la herramienta Codacy. Ha sido común a lo largo del desarrollo realizar commits (antes de aceptar las pull request) para la corrección de code smells y similares.
-*La gestión de equipos. Es fundamental tener un buen ambiente de trabajo (y un grupo de gente comprometida con el resto) y respeto mutuo entre los integrantes, tanto en nuestro subequipo como con los demás. 
+* La gestión de equipos. Es fundamental tener un buen ambiente de trabajo (y un grupo de gente comprometida con el resto) y respeto mutuo entre los integrantes, tanto en nuestro subequipo como con los demás. 
 
 En la pregunta de propuestas para los proyectos futuros, al grupo se le ha ocurrido lo siguiente:
 * Reutilización de censos entre votaciones: sería muy útil poder incorporar en votaciones futuras censos ya rellenados. Ahorraría mucho tiempo.
