@@ -44,9 +44,10 @@ Incremento: principal incremento funcional del que se ha hecho cargo el miembro 
 Integración con otros equipos
 Equipos con los que se ha integrado y los motivos por lo que lo ha hecho y lugar en el que se ha dado la integración:
 
-[Nombre-del-equipo](https://github.com/nombredeusuariodegithub): breve descripción de la integración
-[Nombre-del-equipo](https://github.com/nombredeusuariodegithub): breve descripción de la integración
-[Nombre-del-equipo](https://github.com/nombredeusuariodegithub): breve descripción de la integración
+Tenemos un repositorio común para los tres equipos:
+[Decide-part-Aracena-1](https://github.com/decide-part-aracena/decide-part-aracena): en el subsistema voting para poder crear votaciones con varias preguntas, poder crear preguntas con respuestas si/no de forma automática, poder elegir el modo de recuento en la votación.
+[Decide-part-Aracena-3](https://github.com/decide-part-aracena/decide-part-aracena): que los datos obtenidos de las votaciones se puedan mostrar en el visualizer.
+
 Resumen ejecutivo (800 palabras aproximadamente)
 Se sintetizará de un vistazo lo hecho en el trabajo y los datos fundamentales. Se usarán palabras para resumir el proyecto presentado. Contendrá, al menos la siguiente información:
 
