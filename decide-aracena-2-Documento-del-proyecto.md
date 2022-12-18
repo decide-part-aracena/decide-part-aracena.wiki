@@ -30,8 +30,10 @@ Equipos con los que se ha integrado y los motivos por lo que lo ha hecho y lugar
 
 ## Resumen ejecutivo
 Este documento hace referencia a la metodología de trabajo que hemos seguido y los incrementos que hemos llevado a cabo para mejorar la aplicación de Decide. Todo ello, ha sido desarrollado poniendo en práctica los conocimientos tanto teóricos como prácticos vistos en la asignatura.
+
 En nuestro caso, decidimos integrarnos con dos equipos más, para poder optar a una calificación más alta y para poder llevar a cabo la integración continua que es un tema bastante importante dentro de la asignatura de Evolución y Gestión de la Configuración.
 Nuestros incrementos han estado relacionados mayoritariamente con el subsistema de votaciones (voting), aunque también hemos tocado el módulo de visualización (visualizer). En estos subsistemas hemos añadido o mejorado en concreto los incrementos detallados a continuación:
+
 1. Fronted de voting: hemos realizado un frontend de voting en el cual se puede administrar las votaciones, podemos crearlas, iniciarlas, pararlas, realizar el recuento, eliminarlas y editarlas. Por otro lado, nos hemos encargado de la integración para que lo que el equipo decide-part-Aracena-1 había desarrollado, en relación a la elección del tipo de recuento en la votación, pueda funcionar correctamente.
 2. Frontend de question: se ha creado el frontend de administrador de questions en el cual se pueden añadir preguntas con varias respuestas y preguntas con respuestas concretas de Si o No en dicho frontend. En el panel de administrador de questions podemos eliminar las preguntas. Cabe destacar que con respecto a las preguntas de respuesta Si o No hemos sido nosotros los encargados de la integración con lo que había desarrollado el equipo decide-part-Aracena-1.
 3. Frontend de auth: se ha creado un frontend de auths para poder crearlas, eliminarlas y editarlas.
@@ -45,6 +47,7 @@ Con estos incrementos pretendemos agregar valor a la aplicación y añadir nueva
 Para poder llevar a cabo el seguimiento y control del proyecto se ha utilizado la herramienta de Github en la cual hemos podido seguir el flujo de trabajo de cada una de las issues. Estas han sido creadas y asignadas a cada miembro antes de comenzar a desarrollar el proyecto. 
 Tenemos 5 estados: Todo, In Progress, Review, Testing y Done. Además, cabe destacar que hemos creado etiquetas personalizadas que se pueden añadir para identificar el subsistema afectado, entre otras cosas, además de las propias que ofrece la herramienta github. 
 Para el desarrollo del código hemos utilizado la herramienta Visual Studio Code. Comúnmente cada miembro del grupo ha trabajado de forma independiente con su tarea, pero dado el caso en el que algún miembro haya presentado algún problema que le impida avanzar, para evitar malgastar tiempo y agilizar el proceso de finalización de tareas con idea de llegar a la fecha de entrega con todas las  funcionalidades completas, se ha realizado reuniones con el grupo al completo o parte del grupo para intentar solucionarlo lo antes posible, por lo que consideramos que todos hemos participado de manera puntual en el resto de tareas aunque solo hayamos profundizado realmente en las que tenemos asignadas.
+
 Además, se ha integrado Codacy para automatizar el análisis de código cada vez que se hace una pull-request desde la rama de algún miembro hacia develop.
 
 ## Descripción del sistema
@@ -56,8 +59,6 @@ En la aplicación, el administrador puede proponer unas votaciones, con cuestion
 
 La aplicación se ha diseñado principalmente en Python, también en JavaScript para la creación de vistas y HTML. El funcionamiento del sistema se basa en el uso de módulos desarrollados en el framework de Django, estos módulos están relacionados entre sí.
 
-
-
 Los subsistemas que componen la aplicación son los siguientes: 
 Autenticación: Permite el registro de nuevos usuarios, así como el acceso a la aplicación y a las votaciones.
 Censo: Los censos permiten determinar qué usuarios pueden votar en determinadas votaciones y quienes no.
@@ -66,11 +67,8 @@ Cabina de votación: Interfaz para votar. Este subsistema se encarga de mostrar 
 Almacenamiento de votos: los votos se almacenan de forma cifrada en una base de datos, donde tenemos la relación directa de votante y voto. No se puede saber la intención de voto puesto que el voto está cifrado en la base de datos, pero sí tendremos la información de quién ha votado y quién no. 
 Recuento: Post-procesado: Una vez realizado el recuento, tenemos una lista de números, este subsistema de encarga de traducir esa lista de números a un resultado coherente con el tipo de votación.
 Por ejemplo, si es una votación de tipo simple, simplemente habrá que contar el número de veces que aparece cada opción y se dará como ganadora la opción con más opciones. Este subsistema también es el encargado de aplicar diferentes reglas a los resultados, por ejemplo, aplicar reglas de paridad, ley d'Hondt, etc.
-
 Visualización de resultados
-Autenticación: 
-
-
+Autenticación
 Base: Este módulo contiene información básica del modelo de la base de datos como las claves y las autenticaciones de votación.
 Cabina: Con esta aplicación se pueden realizar los votos en la aplicación, accediendo a las votaciones mediante un enlace.
 Censo: Los censos permiten determinar qué usuarios pueden votar en determinadas votaciones y quienes no.
@@ -81,8 +79,10 @@ Almacenamiento: Aquí se mantienen guardados todos los votos de la aplicación.
 Visualización: Este módulo ofrece una representación de los votos en una tabla, para saber la opción ganadora.
 Votación: Contiene la información relativa a las votaciones y a las preguntas que se realizan en ellas.
 Cada módulo se encuentra en carpetas específicas del proyecto. 
+
 A continuación se detalla el funcionamiento del sistema Decide, este sistema se centra principalmente en el módulo de votación que permite crear, modificar y borrar votaciones, además de hacer recuentos, visualizaciones a partir de otros módulos. A partir de una cuenta de administrador se pueden consultar los elementos de la base de datos, así como crearlos, editarlos y eliminarlos. Un administrador, además, podrá dar autorización a otros usuarios para poder realizar algunas acciones, como votar comúnmente. 
 La relación entre los distintos subsistemas es visible durante la creación de una votación, ya que para ello un usuario ya registrado, y con permisos suficientes, puede crear una Auth, esta es una autenticación para alojar la votación en una URL específica, dada por el usuario. Una vez creada esta Auth, con su nombre y URL, se creará las cuestiones que formarán parte de la votación, a la hora de crearlas se deberá indicar una descripción de estas y unas opciones, estás podrán ser múltiples o de tipo sí o no . A continuación, se podrá crear la votación, en esta el administrador podrá rellenar en un formulario de la pregunta, escoger el número de cuestiones necesarias y auth que se desee.
+
 Tras crearla, el administrador podrá, “abrir” esta votación para que sea disponible el votar, pero antes el administrador deberá crear unos censos, en los que se relacionan los usuarios con una votación, a pastor de sus id’s, de esta forma se da permiso a usuarios concretos para poder votar. 
 Una vez parezca conveniente, el administrador podrá “cerrar” esta votación, de esta forma la votación finalizará y no podrá votar ningún usuario más. Será entonces, cuando la votación esté finalizada, cuando se podrá hacer un recuento de los votos con los resultados obtenidos. 
 Una vez obtenidos los resultados, y procesados, será posible comprobar los datos en el visualizador. 
