@@ -24,12 +24,13 @@ La implicación fué calculada con una votación en secreto de todos los miembro
 
 Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- |
-[Carrasco Nuñez, Alejandro](https://github.com/alecarnun) | – | XX | YY | ZZ | II | Descripción breve
-[Delgado Sánchez, José María](https://github.com/Josdelsan)  | – | XX | YY | ZZ | II | Descripción breve
-[López Durán, Noelia](https://github.com/lNoelia) | – | XX | YY | ZZ | II | Descripción breve
-[Molina Arregui, Rosa María](https://github.com/rosmolarr) | – | XX | YY | ZZ | II | Descripción breve
-[Nadal García, Ricardo](https://github.com/Rick3600) | – | XX | YY | ZZ | II | Descripción breve
-**TOTAL** | tHH  | tXX | tYY | tZZ | tII | Descripción breve
+[Carrasco Nuñez, Alejandro](https://github.com/alecarnun) | – | 26| 231| 9| II | Descripción breve
+[Delgado Sánchez, José María](https://github.com/Josdelsan)  | – | 34| 735| ZZ | II | Descripción breve
+[López Durán, Noelia](https://github.com/lNoelia) | – | 34| 1088 | ZZ | II | Descripción breve
+[Molina Arregui, Rosa María](https://github.com/rosmolarr) | – | 18| 415| 6| II | Descripción breve
+[Nadal García, Ricardo](https://github.com/Rick3600) | – | 17| 539| 7| II | Descripción breve
+**TOTAL** | tHH  | 3036| tYY | tZZ | tII | Descripción breve
+
 
 ```bash
 Total ctimes: 1511
