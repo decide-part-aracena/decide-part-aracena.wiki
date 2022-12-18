@@ -49,7 +49,8 @@ La tabla contiene la información de cada miembro del proyecto y el total de la 
 A pesar de que ha realizado una tarea bastante absequible ha realizado la documentación de gestión de ramas y además se ha puesto a ayudar a los demás miembros del equipo decide part aracena 1,2 y 3 echando horas en reuniones individuales de cada uno o por subgrupo.
 
 * Luis Cerrato Sánchez: Ha implemenetado el frontend de cabina de votación con varias preguntas, con los tests correspondientes, así como la documentación referente a la gestión de equipos. Ha asistido a varias reuniones de trabajo, así como la reuniones de release.
-* Juanjo: Ha implementado la paginación
+* Juanjo: Ha implementado la paginación de la página principal de censos en grupos de cinco. Implementación de sistemas de búsqueda e implementación de ordenación ascendente por votante y votación. Todo con sus respectivos test.
+
 * Ernesto: Ha implementado la exportación del censo incluyendo la exportación a distintos tipos de archivos (pdf, ods, xls,...), con sus tests correspondientes. También ha realizado su parte de la documentación asignada. 
 
 ## Integración con otros equipos
