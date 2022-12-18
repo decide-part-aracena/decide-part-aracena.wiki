@@ -58,14 +58,6 @@ Se explicará el sistema desarrollado desde un punto de vista funcional y arquit
 
 ## Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
 
-El Proyecto Decide Part Aracena ha seguido de manera exhaustiva el proceso de integración continua de tal manera que durante este proceso de integración continua se han utilizado herramientas propias para la monitorización y controlación de dichas tareas de integración. Las herramientas utilizadas en la asignatura de evaluación y gestión de la configuración aplicadas a nuestro proyecto son:
-
-<p align="justify">## Github: Mediante esta herramienta hemos creado las issues del proyecto enlazándolas en el Project del repositorio, con esta herramientas además hemos creado el repositorio donde se encuentra nuestro proyecto realizado y actualizándolo a medida que avanzábamos en el desarrollo del proyecto.
-<br>
-## Codacy: Mediante esta herramienta, los miembros del equipo de decide part aracena hemos controlado la calidad del software que hemos implementado, esta herramienta tenía la función de darnos una medición de las métricas de calidad de software y de las buenas prácticas; por ejemplo la calidad del código ofreciéndonos un nivel C del proyecto; la cobertura de dicho proyecto ofreciéndonos un 87% largo indicándonos con esto que tenemos muchas pruebas que cubren buena parte de la funcionalidad realizada a lo largo del cuatrimestre.
-<br>
-## Github Actions**: Mediante esta herramienta hemos asegurado el correcto funcionamiento del código elaborando para ello 2 workflows (flujos de trabajo); uno de los workflows consistía en que cada vez que se hacía una pull request a la rama develop o máster o un push a nuestras ramas de trabajo se ejecutaba un análisis del código verificando el correcto funcionamiento de los tests implementados entre otras coas; el segundo workflow estaba creado en la rama develop y máster y consistía en que cuando se hiciera un push a una de esas 2 ramas se desplegaba a docker una versión actualizada de la imagen de decide de manera automática para evitar tener que crearla x veces cada vez que implementábamos una nueva funcionalidad.</p>
-
 ## Entorno de desarrollo (800 palabras aproximadamente)
 Debe explicar cuál es el entorno de desarrollo que ha usado, cuáles son las versiones usadas y qué pasos hay que seguir para instalar tanto su sistema como los subsistemas relacionados para hacer funcionar el sistema al completo. Si se han usado distintos entornos de desarrollo por parte de distintos miembros del grupo, también debe referenciarlo aquí.
 
