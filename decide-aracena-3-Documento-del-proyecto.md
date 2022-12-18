@@ -30,8 +30,8 @@ Cerrato Sánchez, Luis | 45 | 17 | 147 | 4 | 3 | Frontend de votación con varia
 Suárez David, Rubén | 60 | 22 | 293 | 10 | 6 | Frontend de administración de censos
 Gutiérrez Contreras, Ernesto| 40 | 34 | 266| 9| 4 | Exportación de censos
 Álvarez Campanón, Juan José| 52 | 15| 381| 8| 3 | Ordenación y paginación de censos.
-Ramiro Fernández, Marina| 72 | 43 | 485 | 6 + 1 | 11 (#8, #70, #75, #82, #124, #127, #133, #139, #140, #146, #150)  | Importación de censo a partir de Excel
-TOTAL | 169| 121| 1572| 35| 25| -
+Ramiro Fernández, Marina| 68 | 43 | 485 | 6 + 1 | 11 (#8, #70, #75, #82, #124, #127, #133, #139, #140, #146, #150)  | Importación de censo a partir de Excel
+TOTAL | 165 | 121| 1572| 35| 25| -
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma:
   * Horas: número de horas empleadas en el proyecto.
