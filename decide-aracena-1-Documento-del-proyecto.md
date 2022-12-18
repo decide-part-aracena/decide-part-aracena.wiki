@@ -48,7 +48,7 @@ Total loc: 6617
 
 ## Integración con otros equipos
 Equipos con los que se ha integrado y los motivos por lo que lo ha hecho y lugar en el que se ha dado la integración:
-* [Decide-part-aracena-2](https://github.com/decide-part-aracena/decide-part-aracena): Apartados de la pagina de inicio, panel de administradores
+* [Decide-part-aracena-2](https://github.com/decide-part-aracena/decide-part-aracena): Apartados de la pagina de inicio, panel de administradores, votacion con varias preguntas, pregunta Sí/No y nuevo postprocesado de votos aplicando ley D'Hont
 * [Decide-part-aracena-3](https://github.com/decide-part-aracena/decide-part-aracena): Apartados de la pagina de inicio, nuevo tipo de votacion con definicion y administracion de varias preguntas en la misma votación.
 
 ## Resumen ejecutivo
