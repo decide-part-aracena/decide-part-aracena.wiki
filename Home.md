@@ -2,8 +2,12 @@ Welcome to the decide-part-aracena wiki!
 
 Enlaces a los documentos:
 
-[A](https://github.com/rubsuadav)
-[B](https://github.com/rubsuadav)
-[C](https://github.com/rubsuadav)
-[D](https://github.com/rubsuadav)
-[E](https://github.com/rubsuadav)
+[A](https://github.com/decide-part-aracena/decide-part-aracena/wiki/decide-aracena-1-Documento-del-proyecto)
+<br>
+[B](https://github.com/decide-part-aracena/decide-part-aracena/wiki/decide-aracena-2-Documento-del-proyecto)
+<br>
+[C](https://github.com/decide-part-aracena/decide-part-aracena/wiki/decide-aracena-3-Documento-del-proyecto)
+<br>
+[D](https://github.com/decide-part-aracena/decide-part-aracena/wiki/Diario-del-Equipo)
+<br>
+[E](https://github.com/decide-part-aracena/decide-part-aracena/wiki/Documentos-de-gestión)
