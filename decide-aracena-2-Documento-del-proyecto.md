@@ -86,12 +86,13 @@ La relación entre los distintos subsistemas es visible durante la creación de 
 Tras crearla, el administrador podrá, “abrir” esta votación para que sea disponible el votar, pero antes el administrador deberá crear unos censos, en los que se relacionan los usuarios con una votación, a pastor de sus id’s, de esta forma se da permiso a usuarios concretos para poder votar. 
 Una vez parezca conveniente, el administrador podrá “cerrar” esta votación, de esta forma la votación finalizará y no podrá votar ningún usuario más. Será entonces, cuando la votación esté finalizada, cuando se podrá hacer un recuento de los votos con los resultados obtenidos. 
 Una vez obtenidos los resultados, y procesados, será posible comprobar los datos en el visualizador. 
+
 El equipo ha desarrollado funcionalidades adicionales a la aplicación, que se han integrado con otras con sus pruebas correspondientes.
-Creación de un Frontend para Voting:  este frontend nos ofrece unas vistas donde se podrá  obtener un listado de las votaciones, además de crear, editar, iniciar, finalizar, eliminar y realizar un recuento. 
-Creación de un Frontend para Question: en este caso, este frontend servirá como complemento de Voting, se podrá crear cuestiones de múltiples opciones, además de obtener una lista de estas, un mostrar y eliminar. 
-Creación de un Frontend para Auth: al igual que el frontend anterior será posible obtener un listado de auth, crear un auth, editarlo y eliminarlo. 
-Visualización de resultados en gráficas: Se añade un módulo graphic el cual, accediendo desde el visualizer de la votación, permite ver el recuento de votos (una vez hecho el tally) en dos formatos, una gráfica de barras y otra de tipo donut, ésta última más común en lo que ha votaciones se refiere.
-Integración de la funcionalidad de votación tipo Sí/No en Frontend de Question: como integración con otro grupo, la funcionalidad de este tipo de cuestión han sido añadidas en el frontend en cuestión.  
-Ordenación de votaciones por parámetros. 
-Mostrar información relevante, en tiempo real, de votaciones: se indica el número de usuarios presentes en el censo y el porcentaje de participación del mismo. 
-Visualización de resultados para las nuevas votaciones con varias preguntas: adaptación del módulo visualizer al nuevo sistema de votación. 
+*Creación de un Frontend para Voting:  este frontend nos ofrece unas vistas donde se podrá  obtener un listado de las votaciones, además de crear, editar, iniciar, finalizar, eliminar y realizar un recuento. 
+*Creación de un Frontend para Question: en este caso, este frontend servirá como complemento de Voting, se podrá crear cuestiones de múltiples opciones, además de obtener una lista de estas, un mostrar y eliminar. 
+*Creación de un Frontend para Auth: al igual que el frontend anterior será posible obtener un listado de auth, crear un auth, editarlo y eliminarlo. 
+*Visualización de resultados en gráficas: Se añade un módulo graphic el cual, accediendo desde el visualizer de la votación, permite ver el recuento de votos (una vez hecho el tally) en dos formatos, una gráfica de barras y otra de tipo donut, ésta última más común en lo que ha votaciones se refiere.
+*Integración de la funcionalidad de votación tipo Sí/No en Frontend de Question: como integración con otro grupo, la funcionalidad de este tipo de cuestión han sido añadidas en el frontend en cuestión.  
+*Ordenación de votaciones por parámetros. 
+*Mostrar información relevante, en tiempo real, de votaciones: se indica el número de usuarios presentes en el censo y el porcentaje de participación del mismo. 
+*Visualización de resultados para las nuevas votaciones con varias preguntas: adaptación del módulo visualizer al nuevo sistema de votación. 
