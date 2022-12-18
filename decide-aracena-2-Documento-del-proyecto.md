@@ -5,7 +5,7 @@
 
 ## Miembros del equipo: 
 
-La implicación fué calculada con una votación en secreto de todos los miembros del equipo.
+Consideramos que la implicación del equipo ha sido uniforme.
 
 | Miembro | Implicación |
 | ------------- | ------------- |
