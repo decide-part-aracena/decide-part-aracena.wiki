@@ -12,7 +12,7 @@
 | Miembro | Implicación |
 | ------------- | ------------- |
 | [Ramiro Fernández, Marina](https://github.com/marinaramirofde) | xxx |
-| [Suárez David, Rubén](https://github.com/xxxx) | 10 |
+| [Suárez David, Rubén](https://github.com/rubsuadav) | 10 |
 | [Cerrato Sánchez, Luis ](https://github.com/xxxx) | xxx |
 | [xxxxx, xxxx](https://github.com/xxxx) | xxx |
 | [xxxxx, xxxx](https://github.com/xxxx) | xxx |
