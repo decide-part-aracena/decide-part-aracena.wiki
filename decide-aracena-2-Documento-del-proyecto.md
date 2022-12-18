@@ -47,58 +47,51 @@ Tenemos 5 estados: Todo, In Progress, Review, Testing y Done. Además, cabe dest
 Para el desarrollo del código hemos utilizado la herramienta Visual Studio Code. Comúnmente cada miembro del grupo ha trabajado de forma independiente con su tarea, pero dado el caso en el que algún miembro haya presentado algún problema que le impida avanzar, para evitar malgastar tiempo y agilizar el proceso de finalización de tareas con idea de llegar a la fecha de entrega con todas las  funcionalidades completas, se ha realizado reuniones con el grupo al completo o parte del grupo para intentar solucionarlo lo antes posible, por lo que consideramos que todos hemos participado de manera puntual en el resto de tareas aunque solo hayamos profundizado realmente en las que tenemos asignadas.
 Además, se ha integrado Codacy para automatizar el análisis de código cada vez que se hace una pull-request desde la rama de algún miembro hacia develop.
 
+## Descripción del sistema
+El sistema Decide-part-aracena se basa en una aplicación con un sistema de voto electrónico. 
+El proyecto se divide en subsistemas, los cuales están desacoplados entre ellos. Para conseguir esto, los subsistemas se conectarán entre si mediante API y necesitamos un proyecto base donde configurar las ruts de estas API.
+Este proyecto Django estará dividido en apps (subsistemas y proyecto base), donde cualquier app podrá ser reemplazada individualmente
 
-Tenemos un repositorio común para los tres equipos:
+En la aplicación, el administrador puede proponer unas votaciones, con cuestiones específicas y los usuarios autorizados pueden responder. Estas votaciones deben ser cerradas cuando el administrador lo vea adecuado y posteriormente se puede obtener un recuento con los resultados finales.
 
-
-
-Debe tener claramente identificados los nombres y apellidos de cada componente, grupo al que pertenecen (1, 2, o 3 mañana o tarde), curso académico, nombre del proyecto (seguir la política de nombres). Use este [modelo de portada](https://github.com/EGCETSII/Entregables/wiki/Modelo-de-portada) para el documento del proyecto y alójelo en su repositorio o en una página del [wiki](https://1984.lsi.us.es/wiki-egc/) de la asignatura.
-
-Debe ser un documento elaborado en formato [wiki].
-
-Debe ser un documento presentado de manera profesional guardando la forma en los estilos y contenidos y con el máximo nivel de rigor académico y profesional.
-
-Este curso se recomienda que el documento se aloje o bien en el [wiki de la asignatura](https://1984.lsi.us.es/wiki-egc/) o bien en el repositorio del proyecto usando para ello el lenguaje de [markdown](https://guides.github.com/features/mastering-markdown/) que ofrece github.
-
-Tenga en cuenta los siguientes comentarios generales:
-
-Siempre diferencie claramente las secciones y subsecciones y para ello use etiquetas de encabezado como las que se disponen en los lenguajes tipo markdown
-Apartados del documento
-El documento del proyecto tendrá (al menos) que sintetizar los siguientes apartados:
-
-Indicadores del proyecto
-(debe dejar enlaces a evidencias que permitan de una forma sencilla analizar estos indicadores, con gráficas y/o con enlaces)
-
-Miembro del equipo	Horas	Commits	LoC	Test	Issues	Incremento
-[Apellidos, nombre](https://github.com/nombredeusuariodegithub)	HH	XX	YY	ZZ	II	Descripción breve
-[Apellidos, nombre](https://github.com/nombredeusuariodegithub)	HH	XX	YY	ZZ	II	Descripción breve
-[Apellidos, nombre](https://github.com/nombredeusuariodegithub)	HH	XX	YY	ZZ	II	Descripción breve
-TOTAL	tHH	tXX	tYY	tZZ	tII	Descripción breve
-La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma:
-
-Horas: número de horas empleadas en el proyecto
-Commits: solo contar los commits hechos por miembros del equipo, no lo commits previos
-LoC (líneas de código): solo contar las líneas producidas por el equipo y no las que ya existían o las que se producen al incluir código de terceros
-Test: solo contar los test realizados por el equipo nuevos
-Issues: solo contar las issues gestionadas dentro del proyecto y que hayan sido gestionadas por el equipo
-Incremento: principal incremento funcional del que se ha hecho cargo el miembro del proyecto
-Integración con otros equipos
-Equipos con los que se ha integrado y los motivos por lo que lo ha hecho y lugar en el que se ha dado la integración:
-
-Resumen ejecutivo (800 palabras aproximadamente)
+La aplicación se ha diseñado principalmente en Python, también en JavaScript para la creación de vistas y HTML. El funcionamiento del sistema se basa en el uso de módulos desarrollados en el framework de Django, estos módulos están relacionados entre sí.
 
 
-Descripción del sistema (1.500 palabras aproximadamente)
-Se explicará el sistema desarrollado desde un punto de vista funcional y arquitectónico. Se hará una descripción tanto funcional como técnica de sus componentes y su relación con el resto de subsistemas. Habrá una sección que enumere explícitamente cuáles son los cambios que se han desarrollado para el proyecto.
 
-Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
-Debe dar una visión general del proceso que ha seguido enlazándolo con las herramientas que ha utilizado. Ponga un ejemplo de un cambio que se proponga al sistema y cómo abordaría todo el ciclo hasta tener ese cambio en producción. Los detalles de cómo hacer el cambio vendrán en el apartado correspondiente.
+Los subsistemas que componen la aplicación son los siguientes: 
+Autenticación: Permite el registro de nuevos usuarios, así como el acceso a la aplicación y a las votaciones.
+Censo: Los censos permiten determinar qué usuarios pueden votar en determinadas votaciones y quienes no.
+Votaciones: la votación puede definir una o varias preguntas, con diferente número de opciones y diferentes configuraciones. Puede ser una votación simple como elección múltiple. 
+Cabina de votación: Interfaz para votar. Este subsistema se encarga de mostrar la interfaz de voto de una votación en concreto, permitiendo al votante votar de forma sencilla. 
+Almacenamiento de votos: los votos se almacenan de forma cifrada en una base de datos, donde tenemos la relación directa de votante y voto. No se puede saber la intención de voto puesto que el voto está cifrado en la base de datos, pero sí tendremos la información de quién ha votado y quién no. 
+Recuento: Post-procesado: Una vez realizado el recuento, tenemos una lista de números, este subsistema de encarga de traducir esa lista de números a un resultado coherente con el tipo de votación.
+Por ejemplo, si es una votación de tipo simple, simplemente habrá que contar el número de veces que aparece cada opción y se dará como ganadora la opción con más opciones. Este subsistema también es el encargado de aplicar diferentes reglas a los resultados, por ejemplo, aplicar reglas de paridad, ley d'Hondt, etc.
 
-Entorno de desarrollo (800 palabras aproximadamente)
-Debe explicar cuál es el entorno de desarrollo que ha usado, cuáles son las versiones usadas y qué pasos hay que seguir para instalar tanto su sistema como los subsistemas relacionados para hacer funcionar el sistema al completo. Si se han usado distintos entornos de desarrollo por parte de distintos miembros del grupo, también debe referenciarlo aquí.
+Visualización de resultados
+Autenticación: 
 
-Ejercicio de propuesta de cambio
-Se presentará un ejercicio con una propuesta concreta de cambio en la que a partir de un cambio que se requiera, se expliquen paso por paso (incluyendo comandos y uso de herramientas) lo que hay que hacer para realizar dicho cambio. Debe ser un ejercicio ilustrativo de todo el proceso de evolución y gestión de la configuración del proyecto.
 
-Conclusiones y trabajo futuro
-Se enunciarán algunas conclusiones y se presentará un apartado sobre las mejoras que se proponen para el futuro (curso siguiente) y que no han sido desarrolladas en el sistema que se entrega
+Base: Este módulo contiene información básica del modelo de la base de datos como las claves y las autenticaciones de votación.
+Cabina: Con esta aplicación se pueden realizar los votos en la aplicación, accediendo a las votaciones mediante un enlace.
+Censo: Los censos permiten determinar qué usuarios pueden votar en determinadas votaciones y quienes no.
+Gateway: Un módulo que ofrece un servicio de API de la aplicación de Decide.
+Mixnet: Aplicación que ofrece servicios de encriptado y desencriptado de votos, para mantener a los votantes en el anonimato.
+Post-procesado: Permite realizar un recuento de los votos para obtener los resultados finales de una votación.
+Almacenamiento: Aquí se mantienen guardados todos los votos de la aplicación.
+Visualización: Este módulo ofrece una representación de los votos en una tabla, para saber la opción ganadora.
+Votación: Contiene la información relativa a las votaciones y a las preguntas que se realizan en ellas.
+Cada módulo se encuentra en carpetas específicas del proyecto. 
+A continuación se detalla el funcionamiento del sistema Decide, este sistema se centra principalmente en el módulo de votación que permite crear, modificar y borrar votaciones, además de hacer recuentos, visualizaciones a partir de otros módulos. A partir de una cuenta de administrador se pueden consultar los elementos de la base de datos, así como crearlos, editarlos y eliminarlos. Un administrador, además, podrá dar autorización a otros usuarios para poder realizar algunas acciones, como votar comúnmente. 
+La relación entre los distintos subsistemas es visible durante la creación de una votación, ya que para ello un usuario ya registrado, y con permisos suficientes, puede crear una Auth, esta es una autenticación para alojar la votación en una URL específica, dada por el usuario. Una vez creada esta Auth, con su nombre y URL, se creará las cuestiones que formarán parte de la votación, a la hora de crearlas se deberá indicar una descripción de estas y unas opciones, estás podrán ser múltiples o de tipo sí o no . A continuación, se podrá crear la votación, en esta el administrador podrá rellenar en un formulario de la pregunta, escoger el número de cuestiones necesarias y auth que se desee.
+Tras crearla, el administrador podrá, “abrir” esta votación para que sea disponible el votar, pero antes el administrador deberá crear unos censos, en los que se relacionan los usuarios con una votación, a pastor de sus id’s, de esta forma se da permiso a usuarios concretos para poder votar. 
+Una vez parezca conveniente, el administrador podrá “cerrar” esta votación, de esta forma la votación finalizará y no podrá votar ningún usuario más. Será entonces, cuando la votación esté finalizada, cuando se podrá hacer un recuento de los votos con los resultados obtenidos. 
+Una vez obtenidos los resultados, y procesados, será posible comprobar los datos en el visualizador. 
+El equipo ha desarrollado funcionalidades adicionales a la aplicación, que se han integrado con otras con sus pruebas correspondientes.
+Creación de un Frontend para Voting:  este frontend nos ofrece unas vistas donde se podrá  obtener un listado de las votaciones, además de crear, editar, iniciar, finalizar, eliminar y realizar un recuento. 
+Creación de un Frontend para Question: en este caso, este frontend servirá como complemento de Voting, se podrá crear cuestiones de múltiples opciones, además de obtener una lista de estas, un mostrar y eliminar. 
+Creación de un Frontend para Auth: al igual que el frontend anterior será posible obtener un listado de auth, crear un auth, editarlo y eliminarlo. 
+Visualización de resultados en gráficas: Se añade un módulo graphic el cual, accediendo desde el visualizer de la votación, permite ver el recuento de votos (una vez hecho el tally) en dos formatos, una gráfica de barras y otra de tipo donut, ésta última más común en lo que ha votaciones se refiere.
+Integración de la funcionalidad de votación tipo Sí/No en Frontend de Question: como integración con otro grupo, la funcionalidad de este tipo de cuestión han sido añadidas en el frontend en cuestión.  
+Ordenación de votaciones por parámetros. 
+Mostrar información relevante, en tiempo real, de votaciones: se indica el número de usuarios presentes en el censo y el porcentaje de participación del mismo. 
+Visualización de resultados para las nuevas votaciones con varias preguntas: adaptación del módulo visualizer al nuevo sistema de votación. 
