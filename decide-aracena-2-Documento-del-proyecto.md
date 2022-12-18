@@ -152,4 +152,179 @@ De docker hemos refactorizado algunos aspectos como la imagen base debido a prob
 A su vez, tenemos un workflow que automatiza el despliegue en VPS y despliega la última versión de develop.
 
 
+## Entorno de desarrollo
 
+**Sistemas operativos**
+
+El sistema operativo a usar para el desarrollo del proyecto es Linux, concretamente la versión 22.04 (Jammy Jellyfish). Dentro del equipo se han ejecutado de varias formas distintas, algunos compañeros lo han realizado desde una partición nativa y otros compañeros desde una máquina virtual. Debido a diversos problemas concretamente de memoria de los dispositivos usados. 
+
+**IDE**
+
+Hemos utilizado el Visual Studio Code en la versión 1.70 o superior para poder desarrollar el código. Tenemos que aclarar que se ha utilizado este IDE tanto para frontend como para backend. 
+Para el correcto funcionamiento de la aplicación Decide necesitamos una configuración específica para nuestro entorno de trabajo. En primer lugar, para poder trabajar bajo python necesitamos crear un espacio virtual, en el cual vamos a instalar todos los prerrequisitos necesarios para el correcto funcionamiento del proyecto. Esta configuración es muy importante realizarla de la forma correcta para poder ejecutar el proyecto de forma adecuada.
+* Framework: La versión de Django necesaria es la 2.0. 
+* Lenguaje de programación: El lenguaje de programación necesario para este desarrollo es Python 3.8.
+
+
+Para la instalación del entorno de Decide podemos dirigirnos al siguiente enlace: https://1984.lsi.us.es/wiki-egc/index.php/Instalaci%C3%B3n_de_Decide_22-23, donde encontramos todos los pasos necesarios para llevar a cabo de forma satisfactoria la correcta configuración del entorno.
+
+Necesitamos crear el entorno virtual: *python3 -m venv <myenvname>*
+
+Para poder activar el entorno virtual: *source <myenvname>/bin/activate*
+
+Para poder desactivar el entorno virtual: *deactivate*
+
+No nos podemos olvidar de instalar postgres y git: *sudo apt install postgresql postgresql-contrib apt-get install git git config --global user.name "user_name" git config --global user.email [email@domain.com](mailto:email@domain.com)*
+
+Posteriormente necesitamos realizar un Fork del repositorio original para obtener una copia en nuestro repositorio común y poder trabajar en las funcionalidades asignadas. El enlace donde esta alojado el repositorio original es el siguiente: https://github.com/AndresJR/decide-23.
+
+Y el enlace para poder realizar el commit del repositorio forkeado es: https://github.com/decide-part-aracena/decide-part-aracena.git. Este repositorio es conjunto para todos los miembros tanto de este equipo como de decide-part-Aracena 1 y 2.
+
+Para proceder con el clonado necesitamos ejecutar el  comando: git clone [https://github.com/decide-part-aracena/decide-part-aracena.git](https://github.com/decide-part-aracena/decide-part-aracena.git)
+
+A continuación, abrimos un terminal y procedemos a la instalación de los requisitos del sistema: pip install -r requirements.txt debemos de realizar esta instalación dentro de la carpeta del proyecto Decide. También es necesario configurar el usuario y la base de datos que usará el proyecto. 
+
+*sudo su - postgres* #Acceder a postgres.
+*psql -c "CREATE USER decide WITH PASSWORD 'decide'"* #Creación del usuario.
+*psql -c "ALTER USER decide CREATEDB"* #Otorgamos permisos al usuario.
+*psql -c "DROP DATABASE IF EXISTS decidedb"* #Eliminamos la base de datos si existiese.
+*psql -c "CREATE DATABASE decidedb OWNER decide"* #Creamos la base de datos y la asignamos al usuario.
+*exit* #Para salir de postgres.
+
+Para el correcto funcionamiento del proyecto necesitamos configurar el archivo local_setting.exmple.py existente por uno llamado local_setting.py. En el cual la información que debemos de modificar será:
+*ALLOWED_HOSTS = ["*"]*
+
+# Modules in use, commented modules that you won't use
+MODULES = [ 'authentication', 'base', 'booth', 'census', 'mixnet', 'postproc', 'store', 'visualizer','voting’,]
+
+BASEURL = 'http://localhost:8000'
+
+APIS = {
+    'authentication': BASEURL,
+    'base': BASEURL,
+    'booth': BASEURL,
+    'census': BASEURL,
+    'mixnet': BASEURL,
+    'postproc': BASEURL,
+    'store': BASEURL,
+    'visualizer': BASEURL,
+    'voting': BASEURL,
+}
+
+DATABASES = {
+    'default': {
+        'ENGINE': 'django.db.backends.postgresql',
+        'NAME': 'decidedb',
+        'USER': 'decide',
+        'PASSWORD': 'decide',
+        'HOST': 'localhost',
+        'PORT': '5432',
+    }
+}
+
+# number of bits for the key, all auths should use the same number of bits
+KEYBITS = 256
+
+Una vez configurado necesitamos entrar en la carpeta del proyecto decide y vamos a realizar una primera migración para preparar la base de datos.
+*./manage.py migrate*
+*./manage.py createsuperuser *#usuario: decide, email: , password: decide2020.
+*./manage.py runserver* #Ejecutamos la aplicación.
+
+Para poder llevar a cabo pruebas de nuestro incremento hemos configurado el proyecto siguiendo las directrices indicadas en el siguiente enlace: https://1984.lsi.us.es/wiki-egc/index.php/Pruebas_de_software_22-23
+
+Vamos a instalar el selenium junto con los paquetes de chromium para realizar las pruebas de vistas y por último locust para realizar pruebas de estrés. También hemos añadido el paquete de coverage para comprobar la cobertura del proyecto. 
+
+# Dependencias para las pruebas de vistas
+*su*
+*do apt install chromium-browser chromium-chromedriver*
+*pip install selenium*
+# Dependencias para las pruebas de carga
+*pip install locust*
+# Dependencia para las pruebas de cobertura
+*pip install coverage*
+
+La configuración necesaria para Docker podemos encontrarla en este enlace: https://1984.lsi.us.es/wiki-egc/index.php
+
+Despliegue_de_aplicaciones:_Contenedores_22-23
+Necesitaremos realizar esta configuración previa para el correcto funcionamiento.
+ 
+#Desinstalamos versiones antiguas:
+sudo apt-get remove docker docker-engine docker.io containerd runc
+
+#Instalamos dependencias
+sudo apt-get update
+sudo apt-get install \
+    apt-transport-https \
+    ca-certificates \
+    curl \
+    gnupg-agent \
+    software-properties-common
+
+# Instalamos llave de cifrado
+curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -
+
+# Añadimos el repositorio
+sudo add-apt-repository \
+   "deb [arch=amd64] https://download.docker.com/linux/ubuntu \
+   $(lsb_release -cs) \
+   stable"
+
+# Instalamos docker
+sudo apt-get update
+sudo apt-get install docker-ce docker-ce-cli containerd.io
+
+# Instalamos docker-compose
+sudo apt-get install docker-compose
+
+# Añadimos nuestro usuario al grupo docker
+sudo usermod -aG docker $USER
+# Tenemos que salir de la sesión y volver a entrar para que los cambios tomen efecto
+
+# Probamos que funciona con:
+docker run hello-world
+
+## Ejercicio de propuesta de cambio
+
+Se presentará un ejercicio con una propuesta concreta de cambio en la que a partir de un cambio que se requiera, se expliquen paso por paso (incluyendo comandos y uso de herramientas) lo que hay que hacer para realizar dicho cambio. Debe ser un ejercicio ilustrativo de todo el proceso de evolución y gestión de la configuración del proyecto.
+
+Para no realizar un ejemplo muy largo vamos a explicar cómo detectamos un bug y procedemos. 
+En primer lugar vamos a ponernos en contexto, ejecutando la aplicación de Decide que incluye algunos incrementos realizados. Se detecta que cuando quiero crear una pregunta desde el frontend de question implementado no aparecen las opciones necesarias para incluir en la pregunta. 
+El primer paso es crear una incidencia desde Github, ya que la gestión de incidencias del proyecto se realiza desde Github.
+
+Rellenamos los campos para proceder a su creación. Necesitamos incluir un título que sea claro y descriptivo. En el apartado Assignees ponemos a la persona o personas que tengan relación con el problema encontrado. Según nuestra política debemos incluir en el apartado Labels la etiqueta correspondiente que identifique el problema, en este caso Bug. 
+Para identificar y vincular la issue añadiremos en el apartado Projects el nombre de nuestro proyecto. También necesitamos incluir el Milestone al que pertenece para concretar la fecha a la que pertenece.
+
+Por último cuando tenemos todos los datos completos como podemos apreciar en la imagen, le damos a Submit new issue.  Esta issue se nos creará y se le asociará de forma automática un identificador. 
+
+Este identificador será el que utilizaremos para referenciar los cambios realizados en el código. 
+Una vez que tenemos creada la issue procederemos a en nuestro entorno descargarnos nuestra rama y realizar los cambios pertinentes para corregir el código. 
+
+El primer paso es activar nuestro entorno virtual de python. 
+source <myenvname>/bin/activate
+
+Una vez activado el entorno virtual de python procederemos a entrar en la ruta de nuestro proyecto cd nombreProyecto/decide 
+Realizaremos un git pull para traernos todos los cambios que se encuentra en el repositorio remoto. Procederemos a trabajar en nuestra rama, tenemos dos opciones:
+* Que nuestra rama ya esté selecciona en el IDE, y solo necesitemos actualizarla con la última versión de develop. En este caso después del pull realizaremos un git merge –no-commit origin/develop del modo que se actualizará y podremos comenzar a trabajar.
+* Si nuestra rama no fuera la seleccionada en el IDE debemos realizar un git switch mirama para poder trabajar en ella. Y a continuación necesitamos actualizarla con la última versión de develop. En este caso después del pull realizaremos un git merge –no-commit origin/develop del modo que se actualizará y podremos comenzar a trabajar.
+
+Realizaremos todos los cambios oportunos para solucionar la incidencia abierta. 
+Una vez solucionada esta incidencia vamos a proceder a realizar un commit hacia nuestra rama. En primer lugar necesitaremos añadir los archivos para ello git add . se añadirán todos los archivos cambiados. Ahora para realizar el commit se realizará con git commit -m ‘feature #108: Solucionado el bug de no poder añadir’ Con esto al poner el #108 se está asociando directamente con la issue abierta.
+Una vez realizado el commit realizaremos un git push para que el commit se suba al repositorio remoto. 
+También podemos añadir comentario en la issue si queremos tener una evidencia de que hemos recibido la incidencia.
+
+
+En este punto, el miembro asignado, puede explicar en un comentario sobre cómo se ha solucionado la incidencia, crear una pull-request y añadir a un revisor. 
+
+## Conclusiones y trabajos futuros / Lecciones aprendidas 
+
+Para cerrar el documento de nuestro grupo, decir que el desarrollo de decide-part-aracena-2 ha sido un trabajo bastante duro.
+
+Decimos esto no únicamente por el proyecto, también porque todos los integrantes del grupo optamos por la opción colaborativa en las jornadas, la cual resta mucho tiempo tanto para este cometido como para los de otras asignaturas. Además, tenemos que contar con que el hecho de que estemos en un subgrupo de un trabajo tipo “part”, añade un factor de dificultad en cuanto a la integración continua se refiere. No se trata únicamente de la integración entre los propios compañeros, ha sido clave durante todas estas semanas mantener un contacto activo con las otras dos partes del proyecto decide, con todo lo que eso conlleva: toma de decisiones, reuniones, fechas previas a los milestones, resolución de incidencias que derivan de incrementos ajenos (y propios), etcétera.
+
+Derivado de esto, el grupo ha recogido una serie de lecciones aprendidas:
+* Hemos aprendido la importancia que tiene la integración continua en un proyecto software (principalmente en desarrollos largos). Es clave para que el trabajo avance a buen ritmo. Los mayores problemas que hemos encontrado han sido provocados por issues de otros grupos, sin embargo, estos errores podrían haber sido mucho más críticos sin las anteriormente mencionadas reuniones y comunicaciones.
+* La importancia de la limpieza del código, gracias a los análisis que nos ha ido generando la herramienta Codacy. Ha sido común a lo largo del desarrollo realizar commits (antes de aceptar las pull request) para la corrección de code smells y similares.
+*La gestión de equipos. Es fundamental tener un buen ambiente de trabajo (y un grupo de gente comprometida con el resto) y respeto mutuo entre los integrantes, tanto en nuestro subequipo como con los demás. 
+
+En la pregunta de propuestas para los proyectos futuros, al grupo se le ha ocurrido lo siguiente:
+* Reutilización de censos entre votaciones: sería muy útil poder incorporar en votaciones futuras censos ya rellenados. Ahorraría mucho tiempo.
