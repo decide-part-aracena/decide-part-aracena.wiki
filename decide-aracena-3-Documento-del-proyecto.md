@@ -11,26 +11,27 @@
 
 | Miembro | Implicación |
 | ------------- | ------------- |
-| [Ramiro Fernández, Marina](https://github.com/marinaramirofde) | xxx |
-| [Suárez David, Rubén](https://github.com/rubsuadav) | 10 |
-| [Cerrato Sánchez, Luis ](https://github.com/xxxx) | xxx |
-| [xxxxx, xxxx](https://github.com/xxxx) | xxx |
-| [xxxxx, xxxx](https://github.com/xxxx) | xxx |
+| [Ramiro Fernández, Marina](https://github.com/marinaramirofde) | 9 |
+| [Suárez David, Rubén](https://github.com/rubsuadav) | 9.5 |
+| [Cerrato Sánchez, Luis ](https://github.com/xxxx) | 8|
+| [Álvarez Campanón, Juan José](https://github.com/juaalvcam) | 8.5|
+| [Gutiérrez Contreras, Ernesto](https://github.com/erngutcon) | 8 |
 
 ## Enlaces de interés:
 * Repositorio de código: https://github.com/decide-part-aracena/decide-part-aracena
 * Sistema desplegado: http://decide.ddns.net/
-* Vídeo de las funcionalidades: --------------------------------------
+* Vídeo de las funcionalidades: https://hdvirtual.us.es/discovirt/index.php/s/jawGK3P2HiMmQ2f
 
 ## Indicadores del proyecto:
 Miembro del equipo | Horas | Commits | LoC | Test |        Issues        |     Incremento
 -- | -- | -- | -- | -- | -- | --
 Apellidos, nombre | HH | XX | YY | ZZ | II | Descripción breve
-Cerrato Sánchez, Luis | 25 | 17 | 147 | 4 | 3 | Frontend de votación con varias preguntas
-Gutiérrez Contreras, Ernesto | 23 | 34 | 266 | 9 | 4 | Exportación de censo
-Suárez David, Rubén | 33 | 22 | 293 | 10 | 6 | Frontend de administración de censos
-Ramiro Fernández, Marina| 52 | 43 | 485 | 6 + 1 | 11 (#8, #70, #75, #82, #124, #127, #133, #139, #140, #146, #150)  | Importación de censo a partir de Excel
-TOTAL | tHH | tXX | tYY | tZZ | tII | Descripción breve
+Cerrato Sánchez, Luis | 45 | 17 | 147 | 4 | 3 | Frontend de votación con varias preguntas
+Suárez David, Rubén | 60 | 22 | 293 | 10 | 6 | Frontend de administración de censos
+Gutiérrez Contreras, Ernesto| 40 | 34 | 266| 9| 2| Exportación de censos
+Álvarez Campanón, Juan José| 52 | 15| 381| 8| 3 | Ordenación y paginación de censos.
+Ramiro Fernández, Marina| 72 | 43 | 485 | 6 + 1 | 11 (#8, #70, #75, #82, #124, #127, #133, #139, #140, #146, #150)  | Importación de censo a partir de Excel
+TOTAL | 169| 121| 1572| 35| 25| -
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma:
   * Horas: número de horas empleadas en el proyecto.
@@ -48,8 +49,8 @@ La tabla contiene la información de cada miembro del proyecto y el total de la 
 A pesar de que ha realizado una tarea bastante absequible ha realizado la documentación de gestión de ramas y además se ha puesto a ayudar a los demás miembros del equipo decide part aracena 1,2 y 3 echando horas en reuniones individuales de cada uno o por subgrupo.
 
 * Luis Cerrato Sánchez: Ha implemenetado el frontend de cabina de votación con varias preguntas, con los tests correspondientes, así como la documentación referente a la gestión de equipos. Ha asistido a varias reuniones de trabajo, así como la reuniones de release.
-* Juanjo ?
-* Ernesto: Ha implementado la exportación de censo, con varios tipos de exportaciones, con sus tests correspondientes, así como la parte de la documentación que se le ha asignado. Ha asistido a varias reuniones de trabajo.
+* Juanjo: Ha implementado la paginación
+* Ernesto ?
 
 ## Integración con otros equipos
 ## Resumen ejecutivo (800 palabras aproximadamente)
@@ -181,6 +182,8 @@ Importación de censos a partir de Excel:
 Esta funcionalidad nos permite poder  importar los censos mediante archivos .xlsx (formato típico de excel). Utiliza un sistema de filtrado donde hemos tenido que utilizar la librería pandas para tratar los datos convirtiéndolos en dataframes
 
 Fronted de cabina de votación con varias preguntas:
+
+Al acceder a la cabina de votación, por medio del listado de votaciones o por la vista principal de la aplicación, primero se inicia sesión con el usuario a votar, y después  se pueden escoger diferentes opciones para las preguntas previamente creadas y pulsar el botón de enviar para que se envíen los votos.
 
 Fronted de la administración de censo:
 
