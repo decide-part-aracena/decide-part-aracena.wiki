@@ -260,27 +260,28 @@ sudo apt-get install \
     gnupg-agent \
     software-properties-common
 
-# Instalamos llave de cifrado
+* Instalamos llave de cifrado
 curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -
 
-# Añadimos el repositorio
+* Añadimos el repositorio
 sudo add-apt-repository \
    "deb [arch=amd64] https://download.docker.com/linux/ubuntu \
    $(lsb_release -cs) \
    stable"
 
-# Instalamos docker
+* Instalamos docker
 sudo apt-get update
 sudo apt-get install docker-ce docker-ce-cli containerd.io
 
-# Instalamos docker-compose
+* Instalamos docker-compose
 sudo apt-get install docker-compose
 
-# Añadimos nuestro usuario al grupo docker
+* Añadimos nuestro usuario al grupo docker
 sudo usermod -aG docker $USER
-# Tenemos que salir de la sesión y volver a entrar para que los cambios tomen efecto
 
-# Probamos que funciona con:
+* Tenemos que salir de la sesión y volver a entrar para que los cambios tomen efecto
+
+* Probamos que funciona con:
 docker run hello-world
 
 ## Ejercicio de propuesta de cambio
