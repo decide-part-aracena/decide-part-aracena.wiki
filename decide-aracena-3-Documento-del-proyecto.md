@@ -43,7 +43,8 @@ La tabla contiene la información de cada miembro del proyecto y el total de la 
 
 * Marina Ramiro Fernández:
 
-* Rubén Suárez David: A pesar de que ha realizado una tarea bastante absequible ha realizado la documentación de gestión de ramas y además se ha puesto a ayudar a los demás miembros del equipo decide part aracena 1,2 y 3 echando horas en reuniones individuales de cada uno o por subgrupo.
+* Rubén Suárez David: Ha implementado la funcionalidad del frontend de administración de censos.
+A pesar de que ha realizado una tarea bastante absequible ha realizado la documentación de gestión de ramas y además se ha puesto a ayudar a los demás miembros del equipo decide part aracena 1,2 y 3 echando horas en reuniones individuales de cada uno o por subgrupo.
 
 * Luis Cerrato Sánchez: Ha implemenetado el frontend de cabina de votación con varias preguntas, con los tests correspondientes, así como la documentación referente a la gestión de equipos. Ha asistido a varias reuniones de trabajo, así como la reuniones de release.
 * Juanjo ?
