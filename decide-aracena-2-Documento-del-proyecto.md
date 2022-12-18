@@ -238,9 +238,9 @@ Vamos a instalar el selenium junto con los paquetes de chromium para realizar la
 *su*
 *do apt install chromium-browser chromium-chromedriver*
 *pip install selenium*
-# Dependencias para las pruebas de carga
+* Dependencias para las pruebas de carga
 *pip install locust*
-# Dependencia para las pruebas de cobertura
+* Dependencia para las pruebas de cobertura
 *pip install coverage*
 
 La configuración necesaria para Docker podemos encontrarla en este enlace: https://1984.lsi.us.es/wiki-egc/index.php
@@ -248,10 +248,10 @@ La configuración necesaria para Docker podemos encontrarla en este enlace: http
 Despliegue_de_aplicaciones:_Contenedores_22-23
 Necesitaremos realizar esta configuración previa para el correcto funcionamiento.
  
-#Desinstalamos versiones antiguas:
+* Desinstalamos versiones antiguas:
 sudo apt-get remove docker docker-engine docker.io containerd runc
 
-#Instalamos dependencias
+* Instalamos dependencias
 sudo apt-get update
 sudo apt-get install \
     apt-transport-https \
