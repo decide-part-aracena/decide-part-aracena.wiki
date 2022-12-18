@@ -1,4 +1,4 @@
-# Decide-part-aracena-1
+# Decide-part-aracena-2
 * Grupo 1 
 * Curso escolar: 2022/2023
 * Asignatura: Evolución y gestión de la configuración
@@ -9,11 +9,11 @@ La implicación fué calculada con una votación en secreto de todos los miembro
 
 | Miembro | Implicación |
 | ------------- | ------------- |
-| [García Bohórquez, José Ignacio](https://github.com/josgarboh)| 10 |
-| [Qazza Cevallos, Aisha Doris](https://github.com/aisqazcev) | 10 |
-| [Salgado Bravo, Laura](https://github.com/lausalbra) | 10 |
-| [Sánchez Rodríguez, Manuel](https://github.com/mansanrod4) | 10 |
-| [Sánchez Rodríguez, Oliva](https://github.com/olisanrod) | 10 |
+| [García Bohórquez, José Ignacio](https://github.com/josgarboh)| 9.8 |
+| [Qazza Cevallos, Aisha Doris](https://github.com/aisqazcev) | 9.8 |
+| [Salgado Bravo, Laura](https://github.com/lausalbra) | 9.8 |
+| [Sánchez Rodríguez, Manuel](https://github.com/mansanrod4) | 9.8 |
+| [Sánchez Rodríguez, Oliva](https://github.com/olisanrod) | 9.8 |
 
 Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- |
