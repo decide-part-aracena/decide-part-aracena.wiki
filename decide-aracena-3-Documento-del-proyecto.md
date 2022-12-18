@@ -279,7 +279,15 @@ Debe explicar cuál es el entorno de desarrollo que ha usado, cuáles son las ve
 Se presentará un ejercicio con una propuesta concreta de cambio en la que a partir de un cambio que se requiera, se expliquen paso por paso (incluyendo comandos y uso de herramientas) lo que hay que hacer para realizar dicho cambio. Debe ser un ejercicio ilustrativo de todo el proceso de evolución y gestión de la configuración del proyecto.
 
 ## Conclusiones y trabajo futuro
-Se enunciarán algunas conclusiones y se presentará un apartado sobre las mejoras que se proponen para el futuro (curso siguiente) y que no han sido desarrolladas en el sistema que se entrega
+
+	A nuestro parecer, el proyecto conlleva un número de horas que serían mejor organizadas si desde el comienzo de la asignatura se construyeran los distintos equipos así como la asignación de la temática o módulos.
+	En cuanto a las propuestas de futuro que no han sido desarrolladas en el sistema que se entrega podemos enumerar lo siguiente:
+
+Importación de censo a partir de archivos de formatos distintos al xlsx con desplegable.
+Importación de censo y creación de nuevas votaciones a partir del archivo subido.
+Más opciones de filtrado y ordenación del censo.
+Interfaz responsive de la cabina de votación para que funcione en dispositivos móviles.
+Accesibilidad en la cabina de votación.
 
 </body>
 </html>
