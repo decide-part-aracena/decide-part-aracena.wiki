@@ -273,7 +273,59 @@ cuyos valores son decide, decide, decide en ambos casos. Finalmente se aplican l
                     -	Imprime por consola los logs de la aplicación pudiéndose ver las peticiones HTTP de tipo GET y POST que se hacen a la aplicación.</p>
 
 ## Entorno de desarrollo (800 palabras aproximadamente)
-Debe explicar cuál es el entorno de desarrollo que ha usado, cuáles son las versiones usadas y qué pasos hay que seguir para instalar tanto su sistema como los subsistemas relacionados para hacer funcionar el sistema al completo. Si se han usado distintos entornos de desarrollo por parte de distintos miembros del grupo, también debe referenciarlo aquí.
+
+En este documento se explicará el entorno de desarrollo utilizado por parte de los miembros del equipo y las distintas opciones que se han usado.
+La primera de ellas es el uso de una máquina virtual Ubuntu, versión 20.04 ó 22.04. Dichas máquinas virtuales eran creadas desde VirtualBox, aplicación la cual sirve para hacer máquinas virtuales con instalaciones de sistemas operativos. Esto quiere decir que, si tienes un ordenador con Windows, GNU/Linux o incluso macOS, puedes crear una máquina virtual con cualquier otro sistema operativo para utilizarlo dentro del que estés usando. Para el uso de estas, previamente tenías que descargar el ISO de Ubuntu e inicializarla desde la aplicación añadiéndole la configuración a tu gusto.
+La segunda es la instalación de Ubuntu en un pendrive, la cual fue usada por un solo miembro del grupo y se realizaba con la descarga e instalación mediante otro programa externo de la imagen de Ubuntu en el dispositivo, para realizar después la configuración de arranque de tu PC para que se inicie con la imagen nueva.
+Una vez dentro de Ubuntu, realizaremos las siguientes instalaciones desde el terminal, para tener todo a punto para la realización del proyecto Decide.
+sudo add-apt-repository ppa:deadsnakes/ppa
+sudo apt update
+sudo apt install python3.8 python3.8-dev python3.8-venv python3-pip postgresql libpq-dev
+En el comando de arriba realizamos la instalación de Python y del entorno virtual.
+python3.8 -m venv pyEnv
+source pyEnv/bin/actívate
+Activamos el entorno virtual creado previamente.
+git clone https://github.com/decide-part-aracena/decide-part-aracena.git
+Una vez clonado el repositorio del proyecto, instalaremos una serie de paquetes para el correcto funcionamiento del proyecto en general. Todos estos paquetes se encuentran incluidos en un .txt con las versiones necesarias para nuestro proyecto. Por lo que, lo primero será acceder a requirements.txt y una vez dentro realizar el comando pip install -r requirements.txt. Se descargarán los siguientes paquetes:
+Django==2.0
+pycryptodome==3.6.6
+djangorestframework==3.7.7
+django-cors-headers==2.1.0
+requests==2.18.4
+django-filter==1.1.0
+psycopg2==2.8.4
+django-rest-swagger==2.2.0
+coverage==4.5.2
+django-nose==1.4.6
+jsonnet==0.12.1
+pandas==1.5.1
+django-import-export
+selenium
+django-allauth
+WeasyPrint
+
+Una vez instalados los paquetes, se procederá a crear una base de datos y el usuario postgres. Esta creación se realiza siguiendo los siguientes comandos (nombre de usuario y contraseña son ejemplos):
+sudo su – postgres
+psql -c "create user decide with password 'complexpassword'"
+psql -c "create database decidedb owner decide"
+exit 
+Para comprobar el correcto uso de código y de realización de tests del proyecto, se siguen una serie de comandos que se detallan a continuación:
+./manage.py createsuperuser
+Creamos un superusuario.
+./manage.py makemigrations
+./manage.py migrate
+Hacemos las migraciones.
+./manage.py runserver
+Iniciamos la aplicación.
+./manage.py test
+Para ejecutar todo el conjunto de tests.
+./manage.py test <módulo a seleccionar>
+Para ejecutar sólo los test de un módulo.
+Para la realización y organización local del código, utilizaremos Visual Studio Code, el cuál es un editor de código fuente desarrollado por Microsoft. Es software libre y multiplataforma, está disponible para Windows, GNU/Linux y macOS. VS Code tiene una buena integración con Git, cuenta con soporte para depuración de código, y dispone de un sinnúmero de extensiones, que básicamente te da la posibilidad de escribir y ejecutar código en cualquier lenguaje de programación.
+En este proyecto, trabajaremos sobre Django, cuya versión que usaremos es la 2.0. Django es un framework web de alto nivel que permite el desarrollo rápido de sitios web seguros y mantenibles. Desarrollado por programadores experimentados, Django se encarga de gran parte de las complicaciones del desarrollo web, por lo que podemos concentrarnos en escribir nuestra aplicación sin necesidad de reinventar la rueda. Es gratuito y de código abierto, tiene una comunidad próspera y activa, una gran documentación y muchas opciones de soporte gratuito y de pago.
+Para la realización de casos de pruebas, concretamente de vistas, utilizaremos una herramienta llamada selenium, la cual es un entorno de pruebas de software para aplicaciones basadas en la web. Selenium provee una herramienta de grabar/reproducir para crear pruebas sin usar un lenguaje de scripting para pruebas (Selenium IDE). También se instala desde el requirements.txt, pero para esta herramienta en particular necesitamos instalar una cosa más, Chromium, el cual es una versión de código abierto de Google Chrome, pero sin todos los códecs exclusivos y otros elementos con los que Google pretende diferenciar Chrome de otros navegadores. Así pues, Chrome es la suma de Chromium y una serie de plugins propietarios, un mantenimiento dedicado, y opciones diseñadas por los desarrolladores de Google para hacerlo único. Para instalarlo, usaremos el siguiente comando: 
+sudo apt install chromium-browser chromium-chromedriver
+
 
 ## Ejercicio de propuesta de cambio
 
