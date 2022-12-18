@@ -44,6 +44,24 @@ La tabla contiene la información de cada miembro del proyecto y el total de la 
 ### Resumen por cada integrante del equipo:
 
 * Marina Ramiro Fernández:
+Encargada de la realización de la task “Importación de censo a partir de Excel”. Con 43 commits que demuestran la evolución de la tarea poco a poco, así como los bugs encontrados en el camino señalados como incidencias en las Issues correspondientes (#124, #127, #133, #140, #146). La únicas issues señaladas como wontfix son:
+#127: Error al comprobar mediante los test que se importan datos duplicados.
+#75: Crear página de error. 
+Se ha desarrollado un sistema que muestra el error en rojo en la vista. Sin embargo, la primera idea fue crear páginas personalizadas de error. También se ha descartado el desplegable para la elección de formato para nuevas modalidades de importación.
+La funcionalidad ha sido concluida correctamente sin errores de integración con el módulo User, Census y Voting. Mantiene la coherencia entre las vistas asociadas a esos módulos así como de las claves primarias que participan. Podemos detallar que se ha cerrado cumpliendo los siguientes requisitos:
+No se podrá realizar una importación sin incluir un archivo excel.
+No se incluirán los datos de archivos con errores: 
+Celdas vacías
+Sin cabecera
+Sin columnas referidas a voting y voter
+Los datos importados no se importarán si ya están en la bbdd.
+Si el votante no está registrado en bbdd se le creará un usuario cuyo id será el especificado en el archivo excel y con un nombre creado aleatoriamente.
+Si el votante está registrado en bbdd su voto se incluirá como un nuevo par (voting-voter) sin necesidad de crearle un nuevo usuario.
+Para intentos incorrectos de importación aparecerá un mensaje de error descriptivo.
+Para que la votación se agregue al census el voting_id debe pertenecer a una votación ya creada previamente y cumpliendo con los estados impuestos para poder realizar votaciones.
+Se han realizado 6 test unitarios, el +1 se refiere al test de la issue #127 wontfix.
+A medida que se ha ido avanzando en la funcionalidad han ido apareciendo nuevos requisitos para que cumpliera con las expectativas de una importación coherente, intuitiva y de calidad.
+
 
 * Rubén Suárez David: Ha implementado la funcionalidad del frontend de administración de censos.
 A pesar de que ha realizado una tarea bastante absequible ha realizado la documentación de gestión de ramas y además se ha puesto a ayudar a los demás miembros del equipo decide part aracena 1,2 y 3 echando horas en reuniones individuales de cada uno o por subgrupo.
