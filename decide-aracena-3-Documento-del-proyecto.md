@@ -50,9 +50,6 @@ La tabla contiene la información de cada miembro del proyecto y el total de la 
 * Ernesto ?
 
 ## Integración con otros equipos
-* [Decide-part-aracena-1](https://github.com/decide-part-aracena/decide-part-aracena): la integración ha consistido en desarrollar el frontend de la votación con varias preguntas, dicha creación ha sido creada por un Alejandro Carrasco Núñez, del grupo decide aracena 1, estableciendo una comuncación con dicho compañero para la resolución de dudas acerca del desarrollo de su funcionalidad. Esta implementación ha tenido lugar en el módulo de Voting.
-* [Decide-part-aracena-2](https://github.com/decide-part-aracena/decide-part-aracena): la integración ha consistido enla adapatación de la visualización de los resultados de la votación con varias preguntas por parte de Manuel Rodríguez Sánchez, de decide aracena 2. Esta implementación ha tenido lugar en el módulo de visualización.
-
 ## Resumen ejecutivo (800 palabras aproximadamente) - Marina
 Se sintetizará de un vistazo lo hecho en el trabajo y los datos fundamentales. Se usarán palabras para resumir el proyecto presentado. Contendrá, al menos la siguiente información:
 
